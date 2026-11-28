@@ -1,0 +1,44 @@
+name: Update OS Family Tree SVG
+
+on:
+  push:
+    paths:
+      - 'os-family-tree/*.csv'
+      - 'os-family-tree/*.conf'
+    branches:
+      - main
+  workflow_dispatch:  # allow manual runs
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  update-svg:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install gnuclad (Launchpad binary)
+        run: |
+          curl -fsSL -o /tmp/gnuclad.tar.gz \
+            "https://launchpad.net/gnuclad/trunk/0.2/+download/gnuclad-0.2.4_amd64_debsource.tar.gz"
+          tar --no-same-owner -xzf /tmp/gnuclad.tar.gz -C /tmp
+          sudo install -m 755 /tmp/gnuclad-0.2.4_amd64/usr/bin/gnuclad /usr/local/bin/gnuclad
+          gnuclad --version
+
+      - name: Regenerate SVG and add viewBox
+        run: python3 scripts/update_os_family_tree.py
+
+      - name: Create Pull Request
+        uses: peter-evans/create-pull-request@v6
+        with:
+          commit-message: "Regenerate OS family tree SVG"
+          title: "Regenerate OS family tree SVG"
+          body: |
+            Automated regeneration of the OS family tree SVG after changes to the CSV or configuration file.
+
+            - Generated with gnuclad 0.2.4 (official Launchpad binary)
+            - `viewBox` attribute added to the `<svg>` tag for website embedding
+          branch: update-os-family-tree-svg
+          delete-branch: true
