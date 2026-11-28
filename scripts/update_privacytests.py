@@ -40,7 +40,7 @@ OS_MAP = {
 }
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
-LAST_GIT_FILE = REPO_ROOT / ".privacytests_last_git"
+LAST_GIT_FILE = Path(__file__).resolve().parent / ".privacytests_last_git"
 EXCLUDED_DEVICE_TESTS = {"Math.tanh(0.123)"}
 TRACKING_CATS = ["navigation", "query", "trackers", "tracker_cookies", "session_1p", "session_3p"]
 COLOR_CLASSES = {"green", "lgreen", "red"}
@@ -239,7 +239,7 @@ def main():
     html_path.write_text(new_html, encoding="utf-8", newline="\n")
 
     LAST_GIT_FILE.write_text(current_git + "\n")
-    print("Updated browser_comparison.htm and .privacytests_last_git")
+    print("Updated browser_comparison.htm and scripts/.privacytests_last_git")
 
 
 if __name__ == "__main__":
