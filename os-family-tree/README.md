@@ -6,25 +6,7 @@ If anyone can contribute corrections that will be much appreciated.
 
 Please note that some operating systems have their end date set to the year 2100 to avoid running into a bug in gnuclad.
 
-## Contribution guide
-The ````.SVG```` file is generated from the ````.CSV```` file using the ````gnuclad```` tool.
-
-### Installation
-gnuclad can be installed via flatpack or snap.
-
-Snap:
-````
-sudo snap install gnuclad
-````
-
-Flatpak:
-````
-flatpak install flathub net.launchpad.Gnuclad
-````
-
-You can also use the [official Debian binary](https://launchpad.net/gnuclad/+download).
-
-### How to edit the .CSV file
+## How to edit the .CSV file
 
 The CSV file can be edited with LibreOffice Calc, for example. It is important here that all lines are formatted as text when opening the CSV file in order to prevent, for example, a date from being automatically adjusted. If you open in in Microsoft Excel, make sure to save it as "CSV (Comma delimited") (note there are multiple variants of the CSV format in Excel, you must use this one).
 
@@ -48,6 +30,28 @@ Anything that is based on the code of the previous OS. If it's just a commercial
 
 What counts as an OS?
 Anything that can run on bare metal. It doesn't need to be fancy; a tiny embedded OS can still count. Please don't add every Linux distro or Windows variant, it's out of scope.
+
+
+## How to create the .SVG file
+The ````.SVG```` file is generated from the ````.CSV```` file using the ````gnuclad```` tool.
+
+**Github will automatically create a new SVG whenever the CSV file gets updated.** 
+Alternatively, you can create the SVG yourself to check it beforehand:
+
+### Installation
+gnuclad can be installed via flatpack or snap.
+
+Snap:
+````
+sudo snap install gnuclad
+````
+
+Flatpak:
+````
+flatpak install flathub net.launchpad.Gnuclad
+````
+
+You can also use the [official Debian binary](https://launchpad.net/gnuclad/+download).
 
 
 
