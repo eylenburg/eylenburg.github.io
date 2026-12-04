@@ -33,7 +33,7 @@
 
 <h1>History of Web Browser Engines from 1990 until today</h1>
 <h2>Many tried, few remain...</h2>
-<p style="color: red; font-size: small;">Last updated: July 2026</p>
+<p style="color: red; font-size: small;">Last updated: December 2026</p>
 
 <p>The loss of browser diversity since the rise of Chromium has been greatly lamented. Below you can find a graph that shows the historical and present browser engines (not browsers, but the HTML rendering engines), as well as from when to when they were developed. For the bigger engines, the market share is indicated by a coloured shape (see legend). <br /><br />
 We're now well into the "fourth era of dominance". NCSA Mosaic dominated at the beginning (first dominance), but it was dethroned by Netscape which briefly held the majority of the market share (second dominance), both of which then were overtaken by Internet Explorer (originally using the engine from Spyglass Mosaic, and later Trident) (third dominance), which then was weakened first by Firefox (Gecko engine) but finally dethroned by Chromium (Blink engine) (fourth dominance). In terms of active and relevant engines there's now only Blink (Chrome, Edge, Opera, Vivaldi, Brave, Samsung Internet, UC Browser and many more), WebKit (Safari and all iOS browsers), and Gecko (Firefox and its forks).</p>
@@ -53,6 +53,7 @@ We're now well into the "fourth era of dominance". NCSA Mosaic dominated at the 
 <li><strong>Servo</strong>. This promising engine was developed by Mozilla, and parts of the Servo engine have been incorporated into Gecko. In 2020, Mozilla fired a quarter of their developers, which apparently included the whole Servo team. Since then, Servo is hosted by the Linux Foundation and again in active development. <span style="background-color: lightgreen;">Open source</span></li>
 <li><strong><a href="https://www.ekioh.com/blog" target="_blank">Flow</a></strong>, which focuses on TVs, but seems to be a promising newcomer. Unfortunately it's not open source so it's likely that the company will concentrate on their TV niche and that Flow won't ever become a real competitor to Blink. <span style="background-color: tomato;">Closed source</span></li>
 <li><strong>LibWeb</strong> and <strong>Ladybird engine</strong>, the engine powering Ladybird and the SerenityOS Browser. They have received some major donations want to publish an alpha version in 2026. Great to see another contender. Note that since 2024, Ladybird is an independent browser project that doesn't target SerenityOS anymore. Therefore, the two browsers now have slightly different engines and the gap will only get bigger over time.<span style="background-color: lightgreen;">Open source</span></li>
+<li><strong><a href="https://vox-browser.org" target="_blank">Vox</a></strong>engine, of the Vox browser. Originally they were using a new engine built from scratch since 2024 but in 2026 they rebased it on Ladybird code, translated to the V language. <span style="background-color: tomato;">Closed source</span></li>
 </ul>
 
 <p><strong>3. Basic browser engines, not suitable for the "modern" web</strong></p>
@@ -61,10 +62,9 @@ We're now well into the "fourth era of dominance". NCSA Mosaic dominated at the 
 <ul>
 <li><strong>Hubbub</strong>, used only in NetSurf, a rather basic browser with no support for advanced web standards such as HTML 5. <span style="background-color: lightgreen;">Open source</span></li>
 <li>The engine of <strong>iBrowse</strong>, which is available for Amiga OS and seems to be a basic browser too without full web standards supports.<span style="background-color: tomato;">Closed source</span></li>
-<li><strong>Cobra</strong> and its fork <strong>CobraEvolution</strong>. These engines are used in the Lobo and LoboEvolution browsers, written in Java. It is unclear to me what's the state of this Lobo browser and engine and whether it's alive or dead, but LoboEvolution/CobraEvolution seems to be still in development. <span style="background-color: lightgreen;">Open source</span></li>
 <li><strong>Gosub</strong>, a new basic web engine in development since late 2023. <span style="background-color: lightgreen;">Open source</span></li>
-<li><strong>Ferus</strong>, a "toy web engine" based on Chawan (a TUI web browser), in development since early 2023. <span style="background-color: lightgreen;">Open source</span></li>
 <li><strong>Mycel</strong>, formerly Opposum, a very basic web browser for Plan 9, in development since 2020. <span style="background-color: lightgreen;">Open source</span></li>
+<li><strong>Sirius</strong>, a new basic web engine for the Ferus engine, in development since 2026, as a successor of the original Ferus engine. <span style="background-color: lightgreen;">Open source</span></li>
 </ul>
 
 <p>   Without JavaScript support:</p>
@@ -74,6 +74,7 @@ We're now well into the "fourth era of dominance". NCSA Mosaic dominated at the 
 <li><strong>HighWire</strong>. This basic browser for Atari and FreeMint had its last release in 2010 but is still being maintained with commit activity in the repo. <span style="background-color: lightgreen;">Open source</span></li>
 <li><strong>KolibriOS WebView</strong>, which started as a text browser but has over time added some basic formatting and image support.<span style="background-color: lightgreen;">Open source</span></li>
 <li><strong>Arachne</strong>. This basic browser supports only the most basic of HTML and CSS. It's not really in active development but happens to get a minor update every couple of years. <span style="background-color: lightgreen;">Open source</span></li>
+<li><strong>Velox</strong>, a browser for classic AmigaOS 3.x, written in 68k assumbly. <span style="background-color: lightgreen;">Open source</span></li>
 </ul>
 
 <p><strong>4. Zombie engines, development has officially ended but they're still not completely dead</strong></p>
@@ -101,16 +102,14 @@ We're now well into the "fourth era of dominance". NCSA Mosaic dominated at the 
 <li><strong><a href="https://www.princexml.com/" target="_blank">Prince</a></strong>. This is a HTML/CSS engine used in a commercial product that converts HTML into PDFs. There's no browser using this engine to display websites. <span style="background-color: tomato;">Closed source</span></li>
 <li><strong><a href="https://github.com/vercel/satori/" target="_blank">Satori</a></strong>. This is a HTML/CSS engine used used to converts HTML into SVGs. There's no browser using this engine to display websites. <span style="background-color: lightgreen;">Open source</span></li>
 <li><strong><a href="https://lexbor.com/" target="_blank">Lexbor</a></strong>. Meant for HTML/CSS based apps or displaying internal HTML documents. <span style="background-color: lightgreen;">Open source</span></li>
-<li><strong><a href="https://vox.sx/" target="_blank">Vox</a></strong>, a new engine built from scratch since 2024 that aims to be an alternative to Electron. <span style="background-color: tomato;">Closed source</span></li>
 </ul>
 
 <p>There are also some Chinese Blink variants. There is little information out there. There seems to be <strong>X5</strong> by Tencent, used in WeChat and some versions of QQ Browser, as well as <strong>T7</strong> used by Baidu's "baiduboxapp" (a search app for phones?), both <span style="background-color: tomato;">Closed source</span>. Other Chinese engines include UC's U3 and Baidu's T5, both of which seem to be dead now. <strong>ArkWeb</strong> first surfaced in 2024, originally announced as an "in-house" engine from Huawei for its upcoming HarmonyOS Next mobile operating system, to be used for web development and rendering within their proprietary framework. However, it is <a href="https://developer.huawei.com/consumer/en/doc/harmonyos-guides/web-component-overview#:~:text=Web%20kernel%20version%3A%20ArkWeb%20is%20developed%20based%20on%20the%20Google%20Chromium%20kernel%2E" target="_blank">confirmed that ArkWeb just based on Blink</a>. So in conclusion, all these Chinese "engines" are based on Blink and it is unclear how much they actually differ or if they are just little more than a rebranding so they can claim they made their own browser engine; perhaps they're some kind of CCP-approved Blink bastardization or a real fork with useful features added - it's hard to tell.</p>
 
 <hr>
 
-<p>Below is an image showing the approximate timeline of browser engines, last updated in March 2025:</p>
-<a href="pics/Browser Engine List.png" target="_blank"><img src="pics/Browser Engine List.png" style="max-width: 100%;" alt="List of Browser Engines and their historical market shares" />
-<p>Click here to open the picture in a new tab</p></a>
+<p>Below is an image showing the approximate timeline of browser engines:</p>
+<object type="image/svg+xml" data="browser-engine-history/timeline.svg" id="svgGraphic"></object>
 
 
 <hr>
