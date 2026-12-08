@@ -183,13 +183,6 @@
   },
   {
     "country": "UK",
-    "status": "proposed",
-    "column": "age_web",
-    "law_name": "HL Bill 135",
-    "comment": "For social media age verification."
-  },
-  {
-    "country": "UK",
     "status": "recommended",
     "column": "content_removal",
     "law_name": "",
