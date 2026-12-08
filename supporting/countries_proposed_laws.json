@@ -156,9 +156,23 @@
   {
     "country": "Canada",
     "status": "proposed",
+    "column": "metadata_retention",
+    "law_name": "Bill C-22 (Lawful Access Act 2026)",
+    "comment": "Proposed surveillance bill that would compel electronic service providers to store Canadians’ metadata for a year."
+  },
+  {
+    "country": "Canada",
+    "status": "proposed",
     "column": "content_removal",
     "law_name": "Bill C-34 (Safe Social Media Act)",
     "comment": "Would ban under-16s from social media, require age verification, and create a Digital Safety Commission that can order content deletion."
+  },
+  {
+    "country": "Canada",
+    "status": "proposed",
+    "column": "age_web",
+    "law_name": "Bill C-34 (Safe Social Media Act)",
+    "comment": "Would ban under-16s from social media platforms and require age verification for everyone else."
   },
   {
     "country": "Canada",
@@ -355,12 +369,12 @@
     "column": "age_web",
     "law_name": "EU Kids Act (COM(2026) 681)",
     "comment": "Would make age verification mandatory to open or keep an unrestricted account on social networks, video-sharing platforms and AI chats."
-  }
+  },
   {
-  "country": "Argentina",
-  "status": "proposed",
-  "column": "age_web",
-  "law_name": "Bill 6018-D-2026",
-  "comment": "Introduced 11/2026 in the Chamber of Deputies. Would require biometric identity and age verification via Renaper (“proof of life”) to open or keep accounts on social media, e-commerce and online gaming platforms (purely passive/informational accounts excluded). Still in committee."
-}
+    "country": "Argentina",
+    "status": "proposed",
+    "column": "age_web",
+    "law_name": "Bill 6018-D-2026",
+    "comment": "Introduced 11/2026 in the Chamber of Deputies. Would require biometric identity and age verification via Renaper (“proof of life”) to open or keep accounts on social media, e-commerce and online gaming platforms (purely passive/informational accounts excluded). Still in committee."
+  }
 ]
