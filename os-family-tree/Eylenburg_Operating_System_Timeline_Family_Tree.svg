@@ -743,6 +743,13 @@
   <marker id='__stop_GNU__Hurd__PPC' markerWidth='7' markerHeight='1' style='overflow:visible;'>
     <use xlink:href='#__fadeout' style='fill:url(#__fadeout_GNU__Hurd__PPC)' />
   </marker>
+  <linearGradient id='__fadeout_OSF/MK' x1='0' y1='0' x2='7' y2='0' gradientUnits='userSpaceOnUse'>
+    <stop stop-color='#FF8585' offset='0' stop-opacity='1' />
+    <stop stop-color='#FF8585' offset='1' stop-opacity='0' />
+  </linearGradient>
+  <marker id='__stop_OSF/MK' markerWidth='7' markerHeight='1' style='overflow:visible;'>
+    <use xlink:href='#__fadeout' style='fill:url(#__fadeout_OSF/MK)' />
+  </marker>
   <linearGradient id='__fadeout_MkLinux' x1='0' y1='0' x2='7' y2='0' gradientUnits='userSpaceOnUse'>
     <stop stop-color='#FF8585' offset='0' stop-opacity='1' />
     <stop stop-color='#FF8585' offset='1' stop-opacity='0' />
@@ -8463,7 +8470,7 @@ style='opacity:0.6;' >
   <path id='__line_GNU__Hurd__PPC' d='M 1555 2785 C 1575.25,2785 1561.75,2755 1582,2755 L 1582 2755 L 1605 2755' stroke='#FF8585' style='stroke-width:4;' marker-end='url(#__stop_GNU__Hurd__PPC)' />
   <path id='__line_MkLinux' d='M 1335 2785 C 1355.25,2785 1341.75,2815 1362,2815 L 1362 2815 L 1557 2815' stroke='#FF8585' style='stroke-width:4;' marker-end='url(#__stop_MkLinux)' />
   <path id='__line_Uros' d='M 2235 2785 C 2255.25,2785 2241.75,2815 2262,2815 L 2262 2815 L 2317 2815' stroke='#8B0000' style='stroke-width:4;' />
-  <path id='__line_OSF/MK' d='M 1250 2755 C 1270.25,2755 1256.75,2785 1277,2785 L 1277 2785 L 2317 2785' stroke='#8B0000' style='stroke-width:4;' />
+  <path id='__line_OSF/MK' d='M 1250 2755 C 1270.25,2755 1256.75,2785 1277,2785 L 1277 2785 L 2262 2785' stroke='#FF8585' style='stroke-width:4;' marker-end='url(#__stop_OSF/MK)' />
   <path id='__line_Paragon__OSF/1__[Paragon]' d='M 1193 2755 C 1228.25,2755 1204.75,2845 1240,2845 L 1240 2845 L 1450 2845' stroke='#FF8585' style='stroke-width:4;' marker-end='url(#__stop_Paragon__OSF/1__[Paragon])' />
   <path id='__line_DEC__OSF/1__AXP' d='M 1186 2755 C 1226.5,2755 1199.5,2875 1240,2875 L 1240 2875 L 1869 2875' stroke='#FF8585' style='stroke-width:4;' marker-end='url(#__stop_DEC__OSF/1__AXP)' />
   <path id='__line_OSF/1' d='M 1103 2515 C 1160.75,2515 1122.25,2755 1180,2755 L 1180 2755 L 1300 2755' stroke='#FF8585' style='stroke-width:4;' marker-end='url(#__stop_OSF/1)' />
@@ -9999,7 +10006,7 @@ style='opacity:0.6;' >
   <circle id='__dot_GNU__Hurd__PPC' cx='1582' cy='2755' r='10' fill='#FF8585' stroke='none' />
   <circle id='__dot_MkLinux' cx='1362' cy='2815' r='10' fill='#FF8585' stroke='none' />
   <circle id='__dot_Uros' cx='2262' cy='2815' r='10' fill='#8B0000' stroke='none' />
-  <circle id='__dot_OSF/MK' cx='1277' cy='2785' r='10' fill='#8B0000' stroke='none' />
+  <circle id='__dot_OSF/MK' cx='1277' cy='2785' r='10' fill='#FF8585' stroke='none' />
   <circle id='__dot_Paragon__OSF/1__[Paragon]' cx='1240' cy='2845' r='10' fill='#FF8585' stroke='none' />
   <circle id='__dot_DEC__OSF/1__AXP' cx='1240' cy='2875' r='10' fill='#FF8585' stroke='none' />
     <circle cx='1332' cy='2875' r='5' fill='#FF8585' stroke='none' />
