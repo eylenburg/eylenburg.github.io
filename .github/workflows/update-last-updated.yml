@@ -1,0 +1,65 @@
+name: Update last-updated dates
+
+on:
+  schedule:
+    # Weekly on Tuesday at 08:00 UTC
+    - cron: '0 8 * * 2'
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - 'countries.htm'
+      - 'os_comparison.htm'
+      - 'android_comparison.htm'
+      - 'linux_comparison.htm'
+      - 'de_comparison.htm'
+      - 'browser_comparison.htm'
+      - 'im_comparison.htm'
+      - 'cloud_comparison.htm'
+      - 'payments.htm'
+      - 'excel.htm'
+      - 'ai_search_maps.htm'
+      - 'os_familytree.htm'
+      - 'de_default.htm'
+      - 'browser_engines.htm'
+      - 'os-family-tree/Eylenburg_Operating_System_Timeline_Family_Tree.svg'
+      - 'default-de-history/default_des.svg'
+      - 'browser-engine-history/timeline.svg'
+      - 'pics/Browser Engine Market Share.png'
+      - 'scripts/update_last_updated.py'
+
+concurrency:
+  group: update-last-updated-dates
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Update last-updated dates
+        env:
+          LAST_UPDATED_SUMMARY: /tmp/last-updated-pr-body.md
+        run: python scripts/update_last_updated.py
+
+      - name: Create Pull Request
+        uses: peter-evans/create-pull-request@v6
+        with:
+          commit-message: "Update last-updated dates"
+          title: "Update last-updated dates"
+          body-path: /tmp/last-updated-pr-body.md
+          branch: update-last-updated-dates
+          delete-branch: true
