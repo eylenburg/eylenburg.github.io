@@ -60,7 +60,7 @@ Pocket Internet Explorer engine (superseded by Trident),,1996,2000,,normal,1996,
 UP.Browser/Openwave engine,,1996,2009,,normal,1996,,,,,#000000,,,,,,,,,
 AOL IWENG engine,,1996,2009,,normal,1996,,,,,#000000,,,,,,,,,
 ICEBrowser engine,,1997,2002,,normal,1997,,,,,#000000,,,,,,,,,
-Gecko (Firefox),browser-logos/firefox.png,1997,2027,,normal,1997,,,,,#CC6600,1997: Netscape develops Gecko as the successor to the Mariner engine,1997,bottom right,2009: Gecko peaks at 32% market share (today c. 3%),2009,auto,2017: Gecko improved using code from Servo engine,2017,auto
+Gecko (Firefox),browser-logos/firefox.svg,1997,2027,,normal,1997,,,,,#CC6600,1997: Netscape develops Gecko as the successor to the Mariner engine,1997,bottom right,2009: Gecko peaks at 32% market share (today c. 3%),2009,auto,2017: Gecko improved using code from Servo engine,2017,auto
 Clecko (Classilla),,2009,2022,Gecko (Firefox),normal,2009,,,,,#CC6600,,,,,,,,,
 Goanna (Pale Moon v26+),browser-logos/palemoon.png,2016,2027,Gecko (Firefox),normal,2016,,,,,#CC6600,2016: Pale Moon developers fork Gecko,2016,auto,,,,,,
 Charlotte engine (for z/VM etc.),,1997,2011,,text,1997,,,,,#000000,,,,,,,,,
