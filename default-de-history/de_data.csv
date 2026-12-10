@@ -1,0 +1,90 @@
+type,name,section,start,end,parent,same_row_as1,same_row_as2,merged_into,fade_in,is_main,logo,rename1,rename1_date,rename2,rename2_date,rename3,rename3_date,de1_label,de1_color,de2_label,de2_start,de2_color,de3_label,de3_start,de3_color,de4_label,de4_start,de4_color,de5_label,de5_start,de5_color,de6_label,de6_start,de6_color,row,footnote
+distro,Chrome OS,linux,2011Q3,2026Q4,Gentoo Linux,,,,,yes,chromeos.png,,,,,,,Aura,green,,,,,,,,,,,,,,,,,
+distro,Gentoo Linux,linux,2002Q1,2026Q4,,,,,,,gentoo.png,,,,,,,none,lightgrey,,,,,,,,,,,,,,,,,
+distro,jurix,linux,1994Q1,1999Q1,,SUSE Linux Enterprise,,,,,,,,,,,,fvwm,darkgrey,KDE,1998Q4,blue,,,,,,,,,,,,,,
+distro,SUSE Linux Enterprise,linux,2003Q4,2026Q4,S.u.S.E. Linux,,,,,,sle.png,,,,,,,GNOME,yellow,SLE Desktop (GNOME),2014Q3,yellow,GNOME,2018Q3,yellow,,,,,,,,,,,
+distro,S.u.S.E. Linux,linux,1996Q2,2026Q4,jurix,,,,,yes,opensuse.png,SuSE Linux,1998Q4,openSUSE,2007Q1,,,fvwm,darkgrey,KDE,1998Q4,blue,KDE/GNOME,2005Q2,yellow+blue,KDE,2009Q4,blue,KDE/GNOME,2018Q2,yellow+blue,KDE/GNOME/Xfce,2021Q2,yellow+blue+red,,"OpenSUSE Leap is shown. KDE Plasma, GNOME, and Xfce are available as live images and as options in the installed (also: no desktop)"
+distro,S.u.S.E.,linux,1994Q2,1995Q3,Slackware,S.u.S.E. Linux,,,,yes,,,,,,,,fvwm,darkgrey,,,,,,,,,,,,,,,,,
+distro,Slackware,linux,1993Q3,2026Q4,SLS,,,,,,slackware.png,,,,,,,fvwm,darkgrey,KDE,1999Q2,blue,,,,,,,,,,,,,,"The installer offers a choice between KDE Plasma, Xfce, various window managers, or none. KDE Plasma is the default desktop if the user decides to do a ""full"" installation"
+distro,SLS,linux,1992Q2,1993Q2,,Slackware,,,,,,,,,,,,fvwm,darkgrey,,,,,,,,,,,,,,,,,
+distro,Caldera ND,linux,1995Q2,1997Q2,Red Hat Linux,Void,,,,,,,,,,,,Looking Glass,green,,,,,,,,,,,,,,,,,
+distro,Caldera OpenLinux,linux,1997Q4,2002Q4,Slackware,Void,,,,,,,,,,,,Looking Glass,green,KDE,1999Q2,blue,,,,,,,,,,,,,,
+distro,Void,linux,2010Q1,2026Q4,,,,,,,void.png,,,,,,,none,lightgrey,Xfce/MATE/Enlightenment/Cinnamon/LXDE/LXQt,2015Q1,green+red,Xfce,2021Q2,red,,,,,,,,,,,"Since 2021 only an Xfce image is offered. The desktops shown between 2014-21 were inconsistent between releases. Before 2014, GNOME live images were sometimes offered, too."
+distro,Lycoris Desktop,linux,2001Q4,2004Q3,Caldera OpenLinux,Solus,,Linux-Mandrake,,,,,,,,,,KDE,blue,,,,,,,,,,,,,,,,,
+distro,Solus,linux,2015Q4,2026Q4,,,,,,,solus.png,,,,,,,Budgie,green,Budgie/MATE/GNOME,2017Q2,yellow+green,Budgie/GNOME/KDE/MATE,2020Q1,blue+green+yellow,Budgie/GNOME/KDE/Xfce,2024Q1,red+blue+green+yellow,,,,,,,,
+distro,Conectiva Linux,linux,1997Q4,2004Q3,Red Hat Linux,PCLinuxOS,,Linux-Mandrake,,,,,,,,,,fvwm,darkgrey,KDE,1999Q4,blue,,,,,,,,,,,,,,
+distro,PCLinuxOS,linux,2005Q4,2026Q4,Linux-Mandrake,,,,,,pclinuxos.png,,,,,,,KDE,blue,KDE/MATE/Xfce,2019Q3,green+blue+red,,,,,,,,,,,,,,"In 2010, PCLinuxOS was briefly released in multiple versions: KDE, GNOME, Xfce, LXDE, Enlightenment, and with the Openbox window manager. This is not shown above."
+distro,Linux-Mandrake,linux,1998Q3,2011Q1,Red Hat Linux,Mageia,OpenMandriva LX,,,yes,,Mandrake Linux,2001Q3,Mandriva Linux,2005Q3,,,KDE,blue,,,,,,,,,,,,,,,,,
+distro,Mageia,linux,2011Q3,2026Q4,Linux-Mandrake,,,,,,mageia.png,,,,,,,KDE,blue,,,,,,,,,,,,,,,,,"The ""classic"" installer offers a choice of KDE Plasma (pre-selected) or GNOME (or custom packages in advanced settings). Live images are available with KDE Plasma, GNOME and Xfce."
+distro,OpenMandriva LX,linux,2013Q4,2026Q4,Linux-Mandrake,,,,,,openmandriva.png,,,,,,,KDE,blue,,,,,,,,,,,,,,,,,
+distro,Red Hat Enterprise Linux (& Clones),linux,2002Q3,2026Q4,Red Hat Linux,,,,,,redhat.png,,,,,,,GNOME,yellow,,,,,,,,,,,,,,,,,"""Clones"" and close relatives include, for example: CentOS, Oracle Linux, Rocky Linux, and Alma Linux. Just like the original RHEL, they all default to GNOME."
+distro,Red Hat Linux,linux,1994Q3,2003Q2,,Fedora,,,,yes,,,,,,,,fvwm,darkgrey,GNOME,1999Q2,yellow,,,,,,,,,,,,,,
+distro,Fedora,linux,2003Q4,2026Q4,Red Hat Linux,,,,,yes,fedora.png,,,,,,,GNOME,yellow,GNOME/KDE,2025Q2,yellow+blue,,,,,,,,,,,,,,"Besides the Workstation (GNOME) and KDE Editions, there are several officially recognized ""Spins"" of Fedora, with COSMIC, Xfce, LXQt, MATE, Cinnamon, LXDE, Budgie, i3, Sway, MiracleWM, and more."
+distro,Turbolinux,linux,1998Q2,2012Q3,Red Hat Linux,Nobara,,,,,,,,,,,,Afterstep,darkgrey,GNOME,1999Q3,yellow,KDE,2001Q4,blue,,,,,,,,,,,"Turbolinux still exists as ""Turbolinux Enterprise Server"", now based on Huawei's OpenEuler distribution (which itself is based on CentOS/RHEL). It does not come with any desktop."
+distro,Nobara,linux,2022Q2,2026Q4,Fedora,,,,,,nobara.png,,,,,,,GNOME,yellow,KDE,2023Q4,blue,,,,,,,,,,,,,,
+distro,Manjaro,linux,2011Q3,2026Q4,Arch Linux,,,,,,manjaro.png,,,,,,,Xfce,red,Xfce/KDE/Openbox,2014Q4,darkgrey+red+blue,Xfce/KDE/GNOME,2018Q3,yellow+red+blue,,,,,,,,,,,
+distro,Cinnarch,linux,2012Q1,2018Q1,Arch Linux,EndeavourOS,,,,,,Antergos,2013Q2,,,,,Cinnamon,green,GNOME,2013Q2,yellow,,,,,,,,,,,,,,
+distro,EndeavourOS,linux,2019Q3,2026Q4,Cinnarch,,,,,,endeavouros.png,,,,,,,Xfce,red,KDE,2024Q1,blue,,,,,,,,,,,,,,
+distro,CachyOS,linux,2021Q4,2026Q4,Arch Linux,,,,,,cachyos.png,,,,,,,KDE,blue,,,,,,,,,,,,,,,,,"The installer offers various desktop environments and window managers, but pre-selects KDE Plasma."
+distro,Arch Linux,linux,2002Q2,2026Q4,,,,,,yes,arch.png,,,,,,,none,lightgrey,,,,,,,,,,,,,,,,,"The manual installation does not set up any desktop. The ""Archinstall"" script (included as an alternative since 04/2021) offers the optional installation of all popular desktop environments."
+distro,SteamOS (Steam Deck),linux,2022Q2,2026Q4,Arch Linux,,,,,,steamos.png,,,,,,,KDE,blue,,,,,,,,,,,,,,,,,
+distro,SteamOS,linux,2013Q4,2021Q3,Debian GNU/Linux,SteamOS (Steam Deck),,,,,,,,,,,,GNOME,yellow,,,,,,,,,,,,,,,,,
+distro,Debian GNU/Linux,linux,1993Q3,2026Q4,,,,,,yes,debian.png,,,,,,,none,lightgrey,GNOME,1999Q3,yellow,,,,,,,,,,,,,,"The installer offers a choice between installing GNOME, KDE Plasma, Xfce, Cinnamon, MATE, LXQt, LXDE, or none. However, GNOME is the pre-selected choice."
+distro,Ubuntu,linux,2004Q3,2026Q4,Debian GNU/Linux,,,,,yes,ubuntu.png,,,,,,,GNOME,yellow,Unity,2011Q2,green,Ubuntu Desktop (GNOME),2017Q4,yellow,,,,,,,,,,,"There are several officially recognized ""Flavours"" of Ubuntu, currently with the following desktop environments: KDE Plasma, Xfce, LXQt, MATE, Budgie, Unity, Cinnamon, and UKUI."
+distro,TuxedoOS,linux,2022Q3,2026Q4,Ubuntu,,,,,,tuxedoos.png,,,,,,,KDE,blue,,,,,,,,,,,,,,,,,
+distro,Pop!_OS,linux,2017Q3,2026Q4,Ubuntu,,,,,,popos.png,,,,,,,GNOME,yellow,COSMIC (GNOME),2021Q3,yellow,COSMIC,2025Q4,green,,,,,,,,,,,
+distro,KDE Neon,linux,2016Q3,2026Q4,Ubuntu,,,,,,kdeneon.png,,,,,,,KDE,blue,,,,,,,,,,,,,,,,,
+distro,elementaryOS,linux,2011Q1,2026Q4,Ubuntu,,,,,,elementaryos.png,,,,,,,GNOME,yellow,Pantheon,2014Q1,green,,,,,,,,,,,,,,
+distro,Zorin OS,linux,2009Q2,2026Q4,Ubuntu,,,,,,zorinos.png,,,,,,,Zorin Desktop (GNOME),yellow,Zorin Desktop (GNOME)/Xfce,2018Q3,red+yellow,,,,,,,,,,,,,,
+distro,Linux Mint,linux,2006Q4,2026Q4,Ubuntu,,,,,,linuxmint.png,,,,,,,GNOME,yellow,Cinnamon/MATE/Xfce/KDE,2012Q2,blue+green+red,Cinnamon/MATE/Xfce,2018Q3,green+red,,,,,,,,,,,
+distro,Hiweed,linux,2004Q2,2026Q4,Debian GNU/Linux,,,,,,deepin.png,Linux Deepin,2010Q1,deepin,2014Q3,,,Xfce,red,LXDE,2008Q4,green,GNOME,2010Q1,yellow,Deepin Desktop,2013Q3,green,,,,,,,,
+distro,SimplyMEPIS,linux,2003Q3,2013Q4,Debian GNU/Linux,MX Linux,,,,,,,,,,,,KDE,blue,,,,,,,,,,,,,,,,,
+distro,MX Linux,linux,2014Q2,2026Q4,SimplyMEPIS,,,,,,mxlinux.png,,,,,,,Xfce,red,Xfce/KDE,2020Q4,red+blue,Xfce/KDE/Fluxbox,2022Q2,darkgrey+red+blue,,,,,,,,,,,
+distro,Lindows,linux,2001Q4,2008Q3,Debian GNU/Linux,NixOS,,,,,,Linspire,2004Q3,,,,,KDE,blue,,,,,,,,,,,,,,,,,"Linspire was ""revived"" (now based on Ubuntu) in 2018. It now uses the GNOME desktop (previously Xfce)."
+distro,NixOS,linux,2013Q3,2026Q4,,,,,,,nixos.png,,,,,,,KDE,blue,KDE/GNOME,2020Q3,yellow+blue,GNOME,2022Q2,yellow,,,,,,,,,,,"GNOME and KDE Plasma live images are available, but the installer offers a choice of GNOME (pre-selected), KDE Plasma, Xfce, MATE, Cinnamon, LXQt, Pantheon, and Enlightenment."
+distro,Corel Linux,linux,1999Q4,2001Q3,Debian GNU/Linux,Guix SD,,,,,,,,,,,,KDE,blue,,,,,,,,,,,,,,,,,
+distro,Xandros,linux,2002Q4,2009Q4,Corel Linux,Guix SD,,,,,,,,,,,,KDE,blue,,,,,,,,,,,,,,,,,"Xandros was ""revived"" (now based on Ubuntu) in 2018, and later renamed to PC/OS. It still uses the KDE Plasma desktop."
+distro,Guix SD,linux,2013Q1,2026Q4,,,,,,,guixsd.png,Guix System,2019Q2,,,,,none,lightgrey,,,,,,,,,,,,,,,,,
+distro,Yggdrasil Linux/GNU/X,linux,1992Q4,1995Q4,,Alpine,,,,,,,,,,,,fvwm,darkgrey,,,,,,,,,,,,,,,,,
+distro,Alpine,linux,2005Q3,2026Q4,,,,,,,alpine.png,,,,,,,none,lightgrey,,,,,,,,,,,,,,,,,"Desktop environments have to be manually installed (officially supported: Xfce, LXQt, KDE Plasma, GNOME, and MATE). Historically, Xfce was the only supported desktop."
+distro,Clear Linux,linux,2015Q1,2025Q3,,,,,,,clearlinux.png,,,,,,,GNOME,yellow,,,,,,,,,,,,,,,,,
+distro,FreeBSD,unix,1993Q4,2026Q4,,,,,,yes,freebsd.png,,,,,,,none,lightgrey,,,,,,,,,,,,,,,,,
+distro,DragonFlyBSD,unix,2004Q3,2026Q4,FreeBSD,,,,,,dragonflybsd.png,,,,,,,none,lightgrey,fvwm,2010Q4,darkgrey,none,2014Q1,lightgrey,,,,,,,,,,,
+distro,NetBSD,unix,1993Q2,2026Q4,,,,,,,netbsd.png,,,,,,,twm,darkgrey,ctwm,2020Q4,darkgrey,,,,,,,,,,,,,,
+distro,OpenBSD,unix,1996Q3,2026Q4,NetBSD,,,,,,openbsd.png,,,,,,,fvwm,darkgrey,,,,,,,,,,,,,,,,,
+distro,IRIX,unix,1990Q1,2006Q3,,OpenIndiana,,,yes,,,,,,,,,Sun NeWS,green,IRIS Workspace,1991Q3,green,Indigo Magic Desktop,1993Q2,green,IRIX Interactive Desktop,1998Q2,green,,,,,,,,
+distro,OpenSolaris,unix,2008Q2,2009Q4,Solaris,OpenIndiana,,,,,,,,,,,,GNOME,yellow,,,,,,,,,,,,,,,,,
+distro,OpenIndiana,unix,2010Q3,2026Q4,OpenSolaris,,,,,,openindiana.png,,,,,,,MATE,green,,,,,,,,,,,,,,,,,
+distro,Solaris,unix,1992Q2,2026Q4,,,,,,,solaris.png,,,,,,,OpenWindows,green,CDE,1997Q3,green,Java Desktop (GNOME),2005Q2,yellow,GNOME,2010Q4,yellow,,,,,,,,
+distro,AIX,unix,1990Q1,2026Q4,,,,,yes,,aix.svg,,,,,,,AIXwindows,green,CDE,1995Q3,green,,,,,,,,,,,,,,
+distro,HP-UX,unix,1990Q1,2025Q4,,,,,yes,,hp-ux.svg,,,,,,,Motif,green,HP-VUE,1992Q3,green,CDE,1996Q1,green,,,,,,,,,,,
+distro,NeXTSTEP,unix,1990Q1,2000Q3,,Mac OS X,,,yes,,,OPENSTEP,1996Q2,Rhapsody,1997Q4,,,NeXTSTEP Desktop,green,OPENSTEP Desktop,1996Q2,green,,,,,,,,,,,,,,
+distro,Mac OS X,unix,2001Q1,2026Q4,NeXTSTEP,,,,,yes,macos.svg,OS X,2012Q3,macOS,2016Q3,,,Aqua,green,,,,,,,,,,,,,,,,,
+desktop,KDE 1,,1998Q3,,,,,,,,,,,,,,,,blue,,,,,,,,,,,,,,,,1,
+desktop,KDE 2,,2000Q4,,,,,,,,,,,,,,,,blue,,,,,,,,,,,,,,,,1,
+desktop,KDE 3,,2002Q2,,,,,,,,,,,,,,,,blue,,,,,,,,,,,,,,,,1,
+desktop,KDE Plasma 4,,2008Q1,,,,,,,,,,,,,,,,blue,,,,,,,,,,,,,,,,1,
+desktop,KDE Plasma 5,,2014Q3,,,,,,,,,,,,,,,,blue,,,,,,,,,,,,,,,,1,
+desktop,KDE Plasma 6,,2024Q1,,,,,,,,,,,,,,,,blue,,,,,,,,,,,,,,,,1,
+desktop,GNOME 1,,1999Q1,,,,,,,,,,,,,,,,yellow,,,,,,,,,,,,,,,,2,
+desktop,GNOME 2,,2002Q2,,,,,,,,,,,,,,,,yellow,,,,,,,,,,,,,,,,2,
+desktop,GNOME 3,,2011Q2,,,,,,,,,,,,,,,,yellow,,,,,,,,,,,,,,,,2,
+desktop,GNOME 4X,,2021Q1,,,,,,,,,,,,,,,,yellow,,,,,,,,,,,,,,,,2,
+desktop,GNOME 5X,,2026Q1,,,,,,,,,,,,,,,,yellow,,,,,,,,,,,,,,,,2,
+desktop,CDE,,1993Q2,,,,,,,,,,,,,,,,green,,,,,,,,,,,,,,,,3,
+desktop,Enlightenment,,1997Q1,,,,,,,,,,,,,,,,green,,,,,,,,,,,,,,,,3,
+desktop,Xfce 3,,1999Q3,,,,,,,,,,,,,,,,red,,,,,,,,,,,,,,,,3,
+desktop,Xfce 4,,2003Q3,,,,,,,,,,,,,,,,red,,,,,,,,,,,,,,,,3,
+desktop,LXDE,,2006Q1,,,,,,,,,,,,,,,,green,,,,,,,,,,,,,,,,3,
+desktop,Unity,,2010Q4,,,,,,,,,,,,,,,,green,,,,,,,,,,,,,,,,3,
+desktop,MATE,,2011Q3,,,,,,,,,,,,,,,,green,,,,,,,,,,,,,,,,3,
+desktop,Deepin,,2013Q2,,,,,,,,,,,,,,,,green,,,,,,,,,,,,,,,,3,
+desktop,LXQt,,2014Q2,,,,,,,,,,,,,,,,green,,,,,,,,,,,,,,,,3,
+desktop,UKUI,,2016Q4,,,,,,,,,,,,,,,,green,,,,,,,,,,,,,,,,3,
+desktop,COSMIC,,2024Q3,,,,,,,,,,,,,,,,green,,,,,,,,,,,,,,,,3,
+desktop,Trinity,,2010Q2,,,,,,,,,,,,,,,,green,,,,,,,,,,,,,,,,4,
+desktop,Cinnamon,,2011Q4,,,,,,,,,,,,,,,,green,,,,,,,,,,,,,,,,4,
+desktop,Budgie,,2014Q1,,,,,,,,,,,,,,,,green,,,,,,,,,,,,,,,,4,
+desktop,Moksha,,2015Q3,,,,,,,,,,,,,,,,green,,,,,,,,,,,,,,,,4,
+desktop,Pantheon,,2013Q3,,,,,,,,,,,,,,,,green,,,,,,,,,,,,,,,,5,
+desktop,Lumina,,2016Q3,,,,,,,,,,,,,,,,green,,,,,,,,,,,,,,,,5,

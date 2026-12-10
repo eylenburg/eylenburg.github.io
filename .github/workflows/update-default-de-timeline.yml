@@ -1,0 +1,36 @@
+name: Update default desktop environments SVG
+
+on:
+  push:
+    paths:
+      - 'default-de-history/**'
+      - '!default-de-history/default_des.svg'
+      - '!default-de-history/README.md'
+    branches:
+      - main
+  workflow_dispatch:  # allow manual runs
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  update-svg:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Render default desktop environments SVG
+        run: python3 default-de-history/generate_de_svg.py
+
+      - name: Create Pull Request
+        uses: peter-evans/create-pull-request@v6
+        with:
+          commit-message: "Regenerate default desktop environments SVG"
+          title: "Regenerate default desktop environments SVG"
+          body: |
+            Automated regeneration of the default desktop environments SVG after changes to the CSV, renderer, logos, legend, or methodology graphic.
+
+            - Generated with `default-de-history/generate_de_svg.py`
+          branch: update-default-de-timeline-svg
+          delete-branch: true

@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="946" height="498" viewBox="0 0 946 498">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs>
+  <marker id="method-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+    <path d="M 0 0 L 10 5 L 0 10 z" fill="#111"/>
+  </marker>
+</defs>
+<g font-family="Liberation Sans, Arial, Helvetica, sans-serif" fill="#111">
+  <text x="12" y="22" font-size="16" font-weight="700">Methodology</text>
+
+  <!-- Start -->
+  <rect x="10" y="36" width="208" height="110" rx="16" fill="#ffffff" stroke="#111" stroke-width="1.6"/>
+  <text x="114" y="58" text-anchor="middle" font-size="11">
+    <tspan x="114" dy="0">Go to download page on</tspan>
+    <tspan x="114" dy="14">distribution's website. Ignore non-</tspan>
+    <tspan x="114" dy="14">graphical ("minimal" / "server" /</tspan>
+    <tspan x="114" dy="14">"base" / "netinstall") and secondary</tspan>
+    <tspan x="114" dy="14">("spin" / "flavour" / "community" /</tspan>
+    <tspan x="114" dy="14">"live") images</tspan>
+  </text>
+
+  <!-- Diamond: multiple images? -->
+  <polygon points="344,43 418,91 344,139 270,91" fill="#ffffff" stroke="#111" stroke-width="1.6"/>
+  <text x="344" y="82" text-anchor="middle" font-size="11">
+    <tspan x="344" dy="0">Are there still</tspan>
+    <tspan x="344" dy="13">multiple images</tspan>
+    <tspan x="344" dy="13">available?</tspan>
+  </text>
+
+  <!-- All available desktops -->
+  <rect x="471" y="36" width="208" height="101" rx="16" fill="#bfbfbf" stroke="#111" stroke-width="1.6"/>
+  <text x="575" y="62" text-anchor="middle" font-size="11">
+    <tspan x="575" dy="0">All available desktops are default</tspan>
+    <tspan x="575" dy="14">(e.g. PCLinuxOS has official KDE,</tspan>
+    <tspan x="575" dy="14">Xfce and MATE images with none</tspan>
+    <tspan x="575" dy="14">being the 'main' version)</tspan>
+  </text>
+
+  <!-- All offered desktops -->
+  <rect x="734" y="73" width="207" height="102" rx="16" fill="#bfbfbf" stroke="#111" stroke-width="1.6"/>
+  <text x="837.5" y="92" text-anchor="middle" font-size="11">
+    <tspan x="837.5" dy="0">All offered desktops are default;</tspan>
+    <tspan x="837.5" dy="14">ignore option of installing none (e.g.</tspan>
+    <tspan x="837.5" dy="14">openSUSE installer offers to install</tspan>
+    <tspan x="837.5" dy="14">KDE, GNOME or Xfce or custom or</tspan>
+    <tspan x="837.5" dy="14">none and the user must decide)</tspan>
+  </text>
+
+  <!-- Run installer -->
+  <rect x="277" y="168" width="134" height="36" rx="14" fill="#ffffff" stroke="#111" stroke-width="1.6"/>
+  <text x="344" y="191" text-anchor="middle" font-size="12">Run installer</text>
+
+  <!-- Default is none (FreeBSD) -->
+  <rect x="10" y="235" width="208" height="100" rx="16" fill="#bfbfbf" stroke="#111" stroke-width="1.6"/>
+  <text x="114" y="266" text-anchor="middle" font-size="11">
+    <tspan x="114" dy="0">Default desktop is "none"</tspan>
+    <tspan x="114" dy="13">(e.g. FreeBSD does not</tspan>
+    <tspan x="114" dy="13">install an X Server</tspan>
+    <tspan x="114" dy="13">by default)</tspan>
+  </text>
+
+  <!-- Diamond: desktop installed? -->
+  <polygon points="334,237 408,285 334,333 260,285" fill="#ffffff" stroke="#111" stroke-width="1.6"/>
+  <text x="334" y="276" text-anchor="middle" font-size="11">
+    <tspan x="334" dy="0">Will a desktop</tspan>
+    <tspan x="334" dy="13">or WM be</tspan>
+    <tspan x="334" dy="13">installed?</tspan>
+  </text>
+
+  <!-- Diamond: pre-selected? -->
+  <polygon points="586,237 660,285 586,333 512,285" fill="#ffffff" stroke="#111" stroke-width="1.6"/>
+  <text x="586" y="276" text-anchor="middle" font-size="11">
+    <tspan x="586" dy="0">Is any desktop</tspan>
+    <tspan x="586" dy="13">pre-selected?</tspan>
+  </text>
+
+  <!-- Diamond: default action none? -->
+  <polygon points="837.5,237 911.5,285 837.5,333 763.5,285" fill="#ffffff" stroke="#111" stroke-width="1.6"/>
+  <text x="837.5" y="270" text-anchor="middle" font-size="11">
+    <tspan x="837.5" dy="0">Is default</tspan>
+    <tspan x="837.5" dy="13">action to not</tspan>
+    <tspan x="837.5" dy="13">install any?</tspan>
+  </text>
+
+  <!-- Ubuntu result -->
+  <rect x="231" y="387" width="207" height="102" rx="16" fill="#bfbfbf" stroke="#111" stroke-width="1.6"/>
+  <text x="334.5" y="418" text-anchor="middle" font-size="11">
+    <tspan x="334.5" dy="0">That desktop is the default</tspan>
+    <tspan x="334.5" dy="13">one (e.g. the Ubuntu installer</tspan>
+    <tspan x="334.5" dy="13">will set up GNOME without</tspan>
+    <tspan x="334.5" dy="13">asking)</tspan>
+  </text>
+
+  <!-- Debian result -->
+  <rect x="482" y="387" width="207" height="103" rx="16" fill="#bfbfbf" stroke="#111" stroke-width="1.6"/>
+  <text x="585.5" y="418" text-anchor="middle" font-size="11">
+    <tspan x="585.5" dy="0">That desktop is the default</tspan>
+    <tspan x="585.5" dy="13">one (e.g. Debian installer</tspan>
+    <tspan x="585.5" dy="13">offers multiple options but</tspan>
+    <tspan x="585.5" dy="13">GNOME is pre-selected)</tspan>
+  </text>
+
+  <!-- Arch result -->
+  <rect x="734" y="386" width="207" height="106" rx="16" fill="#bfbfbf" stroke="#111" stroke-width="1.6"/>
+  <text x="837.5" y="408" text-anchor="middle" font-size="11">
+    <tspan x="837.5" dy="0">Default desktop is "none"</tspan>
+    <tspan x="837.5" dy="13">(e.g. Arch installer offers to</tspan>
+    <tspan x="837.5" dy="13">install various desktops but if the</tspan>
+    <tspan x="837.5" dy="13">user doesn't actively select</tspan>
+    <tspan x="837.5" dy="13">any, none will be installed)</tspan>
+  </text>
+
+  <!-- Arrows -->
+  <g fill="none" stroke="#111" stroke-width="1.6" marker-end="url(#method-arrow)">
+    <!-- start -> diamond1 -->
+    <line x1="218" y1="91" x2="268" y2="91"/>
+    <!-- diamond1 Yes -> available -->
+    <line x1="418" y1="91" x2="469" y2="91"/>
+    <!-- diamond1 No -> run installer -->
+    <line x1="344" y1="139" x2="344" y2="166"/>
+    <!-- run installer -> diamond2 -->
+    <line x1="344" y1="204" x2="344" y2="235"/>
+    <!-- diamond2 No -> freebsd none -->
+    <line x1="260" y1="285" x2="220" y2="285"/>
+    <!-- diamond2 Yes, no questions -> ubuntu -->
+    <line x1="334" y1="333" x2="334" y2="385"/>
+    <!-- diamond2 User can choose -> diamond3 -->
+    <line x1="408" y1="285" x2="510" y2="285"/>
+    <!-- diamond3 Yes -> debian -->
+    <line x1="586" y1="333" x2="586" y2="385"/>
+    <!-- diamond3 No -> diamond4 -->
+    <line x1="660" y1="285" x2="761" y2="285"/>
+    <!-- diamond4 Yes -> arch -->
+    <line x1="837.5" y1="333" x2="837.5" y2="384"/>
+    <!-- diamond4 No default action -> offered -->
+    <line x1="837.5" y1="237" x2="837.5" y2="177"/>
+  </g>
+
+  <!-- Arrow labels -->
+  <g font-size="12">
+    <text x="428" y="82" text-anchor="middle">Yes</text>
+    <text x="358" y="156">No</text>
+    <text x="248" y="276" text-anchor="middle">No</text>
+    <text x="354" y="358">Yes, no</text>
+    <text x="354" y="371">questions asked</text>
+    <text x="459" y="258" text-anchor="middle">User can</text>
+    <text x="459" y="271" text-anchor="middle">choose</text>
+    <text x="600" y="358">Yes</text>
+    <text x="710" y="276" text-anchor="middle">No</text>
+    <text x="851" y="358">Yes</text>
+    <text x="851" y="214">No default</text>
+    <text x="851" y="227">action</text>
+  </g>
+</g>
+</svg>
