@@ -107,6 +107,13 @@
   {
     "country": "US",
     "status": "proposed",
+    "column": "age_web",
+    "law_name": "TRACT Act",
+    "comment": "ID checks (KYC) for powerful AI models, including downloads for local AIs. Not age verification, but ID verification."
+  },
+  {
+    "country": "US",
+    "status": "proposed",
     "column": "age_devices",
     "law_name": "Digital Age Assurance Act of 2026, S. 5090",
     "comment": "Would bring OS-level age declaration requirements to all US states."
