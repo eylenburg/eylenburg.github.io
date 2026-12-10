@@ -23,7 +23,7 @@ distro,Fedora,linux,2003Q4,2026Q4,Red Hat Linux,,,,,yes,fedora.png,,,,,,,GNOME,y
 distro,Turbolinux,linux,1998Q2,2012Q3,Red Hat Linux,Nobara,,,,,,,,,,,,Afterstep,darkgrey,GNOME,1999Q3,yellow,KDE,2001Q4,blue,,,,,,,,,,,"Turbolinux still exists as ""Turbolinux Enterprise Server"", now based on Huawei's OpenEuler distribution (which itself is based on CentOS/RHEL). It does not come with any desktop."
 distro,Nobara,linux,2022Q2,2026Q4,Fedora,,,,,,nobara.png,,,,,,,GNOME,yellow,KDE,2023Q4,blue,,,,,,,,,,,,,,
 distro,Manjaro,linux,2011Q3,2026Q4,Arch Linux,,,,,,manjaro.png,,,,,,,Xfce,red,Xfce/KDE/Openbox,2014Q4,darkgrey+red+blue,Xfce/KDE/GNOME,2018Q3,yellow+red+blue,,,,,,,,,,,
-distro,Cinnarch,linux,2012Q1,2018Q1,Arch Linux,EndeavourOS,,,,,,Antergos,2013Q2,,,,,Cinnamon,green,GNOME,2013Q2,yellow,,,,,,,,,,,,,,
+distro,Cinnarch,linux,2012Q1,2019Q1,Arch Linux,EndeavourOS,,,,,,Antergos,2013Q2,,,,,Cinnamon,green,GNOME,2013Q2,yellow,,,,,,,,,,,,,,
 distro,EndeavourOS,linux,2019Q3,2026Q4,Cinnarch,,,,,,endeavouros.png,,,,,,,Xfce,red,KDE,2024Q1,blue,,,,,,,,,,,,,,
 distro,CachyOS,linux,2021Q4,2026Q4,Arch Linux,,,,,,cachyos.png,,,,,,,KDE,blue,,,,,,,,,,,,,,,,,"The installer offers various desktop environments and window managers, but pre-selects KDE Plasma."
 distro,Arch Linux,linux,2002Q2,2026Q4,,,,,,yes,arch.png,,,,,,,none,lightgrey,,,,,,,,,,,,,,,,,"The manual installation does not set up any desktop. The ""Archinstall"" script (included as an alternative since 04/2021) offers the optional installation of all popular desktop environments."
