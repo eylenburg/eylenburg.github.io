@@ -231,6 +231,13 @@
     "comment": "Proposed in 09/2026."
   },
   {
+    "country": "France",
+    "status": "proposed",
+    "column": "crypto_ban",
+    "law_name": "Bill No 3690",
+    "comment": "Proposed law (2026) to ban payments using Monero and other cryptocurrencies with built-in privacy features or technologies that obscure cryptocurrency transactions"
+  },
+  {
     "country": "Switzerland",
     "status": "proposed",
     "column": "metadata_retention",
