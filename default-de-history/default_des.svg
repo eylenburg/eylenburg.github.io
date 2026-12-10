@@ -497,7 +497,7 @@
 <rect x="1523.62" y="1150.00" width="1.01" height="33.00" fill="url(#g47)" fill-opacity="0.875"/>
 <rect x="1524.44" y="1150.00" width="1.01" height="33.00" fill="url(#g47)" fill-opacity="1.000"/>
 <rect x="1184.00" y="1198.00" width="65.00" height="33.00" fill="url(#g48)"/>
-<rect x="1249.00" y="1198.00" width="260.00" height="33.00" fill="url(#g49)"/>
+<rect x="1249.00" y="1198.00" width="312.00" height="33.00" fill="url(#g49)"/>
 <rect x="1245.75" y="1198.00" width="6.50" height="33.00" fill="url(#g48)"/>
 <rect x="1245.75" y="1198.00" width="1.01" height="33.00" fill="url(#g49)" fill-opacity="0.125"/>
 <rect x="1246.56" y="1198.00" width="1.01" height="33.00" fill="url(#g49)" fill-opacity="0.250"/>
@@ -766,7 +766,7 @@
 <polyline fill="none" stroke="#ffc000" stroke-width="1.5" stroke-linejoin="miter" points="1707.0,1086.0 1707.0,1118.5 1717.0,1118.5"/>
 <polyline fill="none" stroke="#808080" stroke-width="1.5" stroke-linejoin="miter" points="1148.0,1295.0 1148.0,1166.5 1158.0,1166.5"/>
 <polyline fill="none" stroke="#808080" stroke-width="1.5" stroke-linejoin="miter" points="1174.0,1295.0 1174.0,1214.5 1184.0,1214.5"/>
-<line x1="1509.0" y1="1214.5" x2="1574.0" y2="1214.5" stroke="#ffc000" stroke-width="1.5"/>
+<line x1="1561.0" y1="1214.5" x2="1574.0" y2="1214.5" stroke="#ffc000" stroke-width="1.5"/>
 <polyline fill="none" stroke="#808080" stroke-width="1.5" stroke-linejoin="miter" points="1681.0,1295.0 1681.0,1262.5 1691.0,1262.5"/>
 <polyline fill="none" stroke="#808080" stroke-width="1.5" stroke-linejoin="miter" points="1707.0,1374.0 1707.0,1406.5 1717.0,1406.5"/>
 <polyline fill="none" stroke="#ffc000" stroke-width="1.5" stroke-linejoin="miter" points="1265.0,1439.0 1265.0,1406.5 1275.0,1406.5"/>
