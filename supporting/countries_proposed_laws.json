@@ -65,6 +65,13 @@
   {
     "country": "US",
     "status": "proposed",
+    "column": "encryption",
+    "law_name": "STOP CSAM Act / National Defense Authorization Act (NDAA)",
+    "comment": "makes the use of end-to-end encryption admissible as evidence of bad intent and forces platforms to prove at trial that they couldn't have acted without breaking encryption"
+  },
+  {
+    "country": "US",
+    "status": "proposed",
     "column": "vpn_ban",
     "law_name": "",
     "comment": "Some US states have proposed VPN bans or restrictions (including age verification for VPNs); none have passed yet."
