@@ -172,7 +172,14 @@
     "status": "proposed",
     "column": "metadata_retention",
     "law_name": "Bill C-22 (Lawful Access Act 2026)",
-    "comment": "Proposed surveillance bill that would compel electronic service providers to store Canadians’ metadata for a year."
+    "comment": "Proposed surveillance bill that would compel electronic service providers to store Canadians’ metadata."
+  },
+  {
+    "country": "Canada",
+    "status": "proposed",
+    "column": "vpn_ban",
+    "law_name": "Bill C-22 (Lawful Access Act 2026)",
+    "comment": "Proposed surveillance bill that would compel VPN companies based in Canada or with Canadian users to keep connection logs."
   },
   {
     "country": "Canada",
