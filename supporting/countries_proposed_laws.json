@@ -163,27 +163,6 @@
   {
     "country": "Canada",
     "status": "proposed",
-    "column": "encryption",
-    "law_name": "Bill C-22 (Lawful Access Act 2026)",
-    "comment": "Proposed surveillance bill that would compel electronic service providers to create backdoors and store metadata."
-  },
-  {
-    "country": "Canada",
-    "status": "proposed",
-    "column": "metadata_retention",
-    "law_name": "Bill C-22 (Lawful Access Act 2026)",
-    "comment": "Proposed surveillance bill that would compel electronic service providers to store Canadians’ metadata."
-  },
-  {
-    "country": "Canada",
-    "status": "proposed",
-    "column": "vpn_ban",
-    "law_name": "Bill C-22 (Lawful Access Act 2026)",
-    "comment": "Proposed surveillance bill that would compel VPN companies based in Canada or with Canadian users to keep connection logs."
-  },
-  {
-    "country": "Canada",
-    "status": "proposed",
     "column": "content_removal",
     "law_name": "Bill C-34 (Safe Social Media Act)",
     "comment": "Would ban under-16s from social media, require age verification, and create a Digital Safety Commission that can order content deletion."
