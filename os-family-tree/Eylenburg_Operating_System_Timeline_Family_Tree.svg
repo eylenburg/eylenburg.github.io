@@ -3256,6 +3256,20 @@
   <marker id='__stop_Pocket__PC__[Microsoft]' markerWidth='7' markerHeight='1' style='overflow:visible;'>
     <use xlink:href='#__fadeout' style='fill:url(#__fadeout_Pocket__PC__[Microsoft])' />
   </marker>
+  <linearGradient id='__fadeout_AspireOS' x1='0' y1='0' x2='7' y2='0' gradientUnits='userSpaceOnUse'>
+    <stop stop-color='#FF8C00' offset='0' stop-opacity='1' />
+    <stop stop-color='#FF8C00' offset='1' stop-opacity='0' />
+  </linearGradient>
+  <marker id='__stop_AspireOS' markerWidth='7' markerHeight='1' style='overflow:visible;'>
+    <use xlink:href='#__fadeout' style='fill:url(#__fadeout_AspireOS)' />
+  </marker>
+  <linearGradient id='__fadeout_VMWAros' x1='0' y1='0' x2='7' y2='0' gradientUnits='userSpaceOnUse'>
+    <stop stop-color='#FF8C00' offset='0' stop-opacity='1' />
+    <stop stop-color='#FF8C00' offset='1' stop-opacity='0' />
+  </linearGradient>
+  <marker id='__stop_VMWAros' markerWidth='7' markerHeight='1' style='overflow:visible;'>
+    <use xlink:href='#__fadeout' style='fill:url(#__fadeout_VMWAros)' />
+  </marker>
   <linearGradient id='__fadeout_AtheOS' x1='0' y1='0' x2='7' y2='0' gradientUnits='userSpaceOnUse'>
     <stop stop-color='#ffd198' offset='0' stop-opacity='1' />
     <stop stop-color='#ffd198' offset='1' stop-opacity='0' />
@@ -9006,9 +9020,10 @@ style='opacity:0.6;' >
   <path id='__line_Windows__Phone__7__[Microsoft]' d='M 1773 19135 C 1793.25,19135 1779.75,19105 1800,19105 L 1800 19105 L 1900 19105' stroke='#85d3d3' style='stroke-width:4;' marker-end='url(#__stop_Windows__Phone__7__[Microsoft])' />
   <path id='__line_Pocket__PC__[Microsoft]' d='M 1503 19135 C 1523.25,19135 1509.75,19165 1530,19165 L 1530 19165 L 1870 19165' stroke='#85d3d3' style='stroke-width:4;' marker-end='url(#__stop_Pocket__PC__[Microsoft])' />
   <path id='__line_Windows__CE__[Microsoft]' d='M 1385 19135 L 2170 19135' stroke='#85d3d3' style='stroke-width:4;' marker-end='url(#__stop_Windows__CE__[Microsoft])' />
-  <path id='__line_AspireOS' d='M 1813 19255 C 1833.25,19255 1819.75,19225 1840,19225 L 1840 19225 L 2317 19225' stroke='#FF8C00' style='stroke-width:4;' />
-  <path id='__line_VMWAros' d='M 1682 19255 C 1710.5,19255 1691.5,19315 1720,19315 L 1720 19315 L 2317 19315' stroke='#FF8C00' style='stroke-width:4;' />
-  <path id='__line_Apollo__OS' d='M 2083 19255 C 2103.25,19255 2089.75,19285 2110,19285 L 2110 19285 L 2317 19285' stroke='#FF8C00' style='stroke-width:4;' />
+  <path id='__line_AspireOS' d='M 1813 19255 C 1833.25,19255 1819.75,19225 1840,19225 L 1840 19225 L 2047 19225' stroke='#FF8C00' style='stroke-width:4;' marker-end='url(#__stop_AspireOS)' />
+  <path id='__line_Apollo__OS' d='M 2083 19255 C 2103.25,19255 2089.75,19225 2110,19225 L 2110 19225 L 2317 19225' stroke='#FF8C00' style='stroke-width:4;' />
+  <path id='__line_VMWAros' d='M 1682 19255 C 1710.5,19255 1691.5,19315 1720,19315 L 1720 19315 L 2255 19315' stroke='#FF8C00' style='stroke-width:4;' marker-end='url(#__stop_VMWAros)' />
+  <path id='__line_AROS__One' d='M 2038 19255 C 2058.25,19255 2044.75,19285 2065,19285 L 2065 19285 L 2317 19285' stroke='#FF8C00' style='stroke-width:4;' />
   <path id='__line_AROS' d='M 1360 19255 L 2317 19255' stroke='#FF8C00' style='stroke-width:4;' />
   <path id='__line_Syllable' d='M 1528 19375 C 1548.25,19375 1534.75,19405 1555,19405 L 1555 19405 L 1867 19405' stroke='#ffd198' style='stroke-width:4;' marker-end='url(#__stop_Syllable)' />
   <path id='__line_PyroOS' d='M 1845 19375 C 1845,19375 1845,19375 1845,19375 L 1845 19375 L 1867 19375' stroke='#ffd198' style='stroke-width:4;' marker-end='url(#__stop_PyroOS)' />
@@ -10656,9 +10671,10 @@ style='opacity:0.6;' >
     <circle cx='1672' cy='19135' r='5' fill='#85d3d3' stroke='none' />
     <circle cx='1792' cy='19135' r='5' fill='#85d3d3' stroke='none' />
   <circle id='__dot_AspireOS' cx='1840' cy='19225' r='10' fill='#FF8C00' stroke='none' />
+  <circle id='__dot_Apollo__OS' cx='2110' cy='19225' r='10' fill='#FF8C00' stroke='none' />
   <circle id='__dot_VMWAros' cx='1720' cy='19315' r='10' fill='#FF8C00' stroke='none' />
     <circle cx='1780' cy='19315' r='5' fill='#FF8C00' stroke='none' />
-  <circle id='__dot_Apollo__OS' cx='2110' cy='19285' r='10' fill='#FF8C00' stroke='none' />
+  <circle id='__dot_AROS__One' cx='2065' cy='19285' r='10' fill='#FF8C00' stroke='none' />
   <circle id='__dot_AROS' cx='1360' cy='19255' r='10' fill='#FF8C00' stroke='none' />
   <circle id='__dot_Syllable' cx='1555' cy='19405' r='10' fill='#ffd198' stroke='none' />
   <circle id='__dot_PyroOS' cx='1845' cy='19375' r='10' fill='#ffd198' stroke='none' />
@@ -13218,12 +13234,14 @@ style='opacity:0.6;' >
     <a xlink:href=''><text x='1797' y='19131' >Windows Embedded Compact</text></a>
   <rect x='1849' y='19212' width='55' height='11' fill='#fff' opacity='0.5'  rx='5' ry='5' />
   <a xlink:href=''><text x='1850' y='19221'  >AspireOS</text></a>
+  <rect x='2119' y='19212' width='59' height='11' fill='#fff' opacity='0.5'  rx='5' ry='5' />
+  <a xlink:href=''><text x='2120' y='19221'  >Apollo OS</text></a>
   <rect x='1729' y='19302' width='57' height='11' fill='#fff' opacity='0.5'  rx='5' ry='5' />
   <a xlink:href=''><text x='1730' y='19311'  >VMWAros</text></a>
     <rect x='1793' y='19302' width='86' height='11' fill='#fff' opacity='0.5'  rx='5' ry='5' />
     <a xlink:href=''><text x='1794' y='19311' >Icaros Desktop</text></a>
-  <rect x='2119' y='19272' width='59' height='11' fill='#fff' opacity='0.5'  rx='5' ry='5' />
-  <a xlink:href=''><text x='2120' y='19281'  >Apollo OS</text></a>
+  <rect x='2074' y='19272' width='63' height='11' fill='#fff' opacity='0.5'  rx='5' ry='5' />
+  <a xlink:href=''><text x='2075' y='19281'  >AROS One</text></a>
   <rect x='1369' y='19242' width='35' height='11' fill='#fff' opacity='0.5'  rx='5' ry='5' />
   <a xlink:href=''><text x='1370' y='19251'  >AROS</text></a>
   <rect x='1564' y='19392' width='46' height='11' fill='#fff' opacity='0.5'  rx='5' ry='5' />
