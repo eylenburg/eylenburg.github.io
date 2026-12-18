@@ -302,13 +302,6 @@
   },
   {
     "country": "Germany",
-    "status": "proposed",
-    "column": "metadata_retention",
-    "law_name": "",
-    "comment": "In April 2026 the German government passed a law to make it mandatory for ISPs (and on demand, messengers and email providers) to store IPs for 3 months. The law still needs to be approved by the Bundesrat."
-  },
-  {
-    "country": "Germany",
     "status": "recommended",
     "column": "content_removal",
     "law_name": "",
