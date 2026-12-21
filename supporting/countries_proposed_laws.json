@@ -165,14 +165,14 @@
     "status": "proposed",
     "column": "content_removal",
     "law_name": "Bill C-34 (Safe Social Media Act)",
-    "comment": "Would ban under-16s from social media, require age verification, and create a Digital Safety Commission that can order content deletion."
+    "comment": "Would create Digital Safety Commission that can order deletions, force AI chatbot monitoring and record-keeping (killing zero-retention), and ban under-16s with age verification for all."
   },
   {
     "country": "Canada",
     "status": "proposed",
     "column": "age_web",
     "law_name": "Bill C-34 (Safe Social Media Act)",
-    "comment": "Would ban under-16s from social media platforms and require age verification for everyone else."
+    "comment": "Would ban under-16s from social media and require age verification for everyone else (including potentially chatbots with adult content)."
   },
   {
     "country": "Canada",
