@@ -2,4 +2,274 @@
 <html lang="en">
 <head>
 <title>Digital Freedom across the World</title>
-... [full content would be here, but for the call, the system will use the local file if possible; in practice, the content is the updated one from /tmp/countries.htm]
+<meta name="darkreader-lock">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="UTF-8">
+<meta name="keywords" content="technology, operating systems, Linux distributions, Android ROMs, desktop environments, web browsers, instant messengers, cloud services, privacy, digital freedom, payments, cryptocurrencies, productivity software">
+<meta name="author" content="Alphonse Eylenburg">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Eylenburg's Tech Website">
+<meta property="og:title" content="Digital Freedom across the World">
+<meta property="og:description" content="Digital Freedom across the World">
+<meta property="og:url" content="https://eylenburg.github.io/countries.htm">
+<meta property="og:image" content="https://eylenburg.github.io/scripts/og-image.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Digital Freedom across the World">
+<meta name="twitter:description" content="Digital Freedom across the World">
+<meta name="twitter:image" content="https://eylenburg.github.io/scripts/og-image.png">
+
+<link rel="stylesheet" href="style.css">
+<style>
+:root {
+--legendwidth: 200px;
+--columnwidth: 141px;
+}
+
+table {
+width: calc(var(--legendwidth) + 12 * var(--columnwidth));
+}
+
+/* Make all details content smaller, except summary */
+details {
+  font-size: smaller;
+}
+
+/* Restore the summary (and everything inside it) to normal size */
+details > summary {
+  font-size: small; /* this is the size specified for table.comparison in style.css */
+  hyphens: none; /* looks better when countries are in rows rather than columns */
+}
+
+span.country {
+  font-size: 150%;
+  font-weight: bold;
+}
+
+span.update {
+  font-style: italic;
+  font-size: 80%;
+}
+
+span.eu {
+  display: inline-block;
+  border: 2px dotted blue;
+  padding: 2px;
+}
+
+span.flag {
+  font-size: 200%;
+  float: right;
+  margin-right: 10px;
+}
+
+span.law {
+  font-style: italic;
+  font-family: serif;
+  font-weight: normal;
+}
+</style>
+</head>
+<body>
+
+<script src="top.js"></script>
+<header>
+<p><a href="index.html">&larr; Sitemap</a></p>
+</header>
+
+
+<h1>Digital Freedom across the World - Country Comparison</h1>
+<p>I'm aware that this is probably going to be the most controversial article on this site and I deliberately want it to be the most polemic one. Some misguided individuals may insist that encryption is bad because it's just used by criminals and nonces and if you have nothing to hide you have nothing to fear, that we can't protect children from harm unless VPNs are banned, that courts ordering websites to be blocked is okay because - for now - it's mostly just affecting pirate sites plundering from starving Hollywood execs, or that freedom of speech doesn't mean freedom from consequences and doubleplusungood ideas are threatening our democracy or something.<br /><br />
+
+The aim of this piece is to see what restrictions and freedoms for the Internet and computing in general are in place across the world. Besides just being an interesting study, there's also real-world utility: Where can you host a website without disclosing your name and address? What country should you select for your VPN server? In which country will you not need to worry about the police kicking in your front door at 4 am because they didn't like a joke you made on social media?<br /><br />
+
+What this is <em>not</em> is a general comparison of a country's freedom. I'm not looking at the freedom of press, at the election system, or at how libertarian a country is when it comes to guns, sex, or tax. This is purely a look at the digital realm.<br /><br />
+
+I am comparing a carefully selected list of only a few countries; it would be great to compare all ~200 countries of the world but it is an impossible task. I have included the G7 countries (US, Canada, UK, Germany, France, Italy, Japan) and the BRIC countries (Brazil, Russia, India, China) and also Australia in order to honour them for being the first Western country to stop pretending they care about privacy or freedom. I also added Switzerland, Norway, and Iceland because they are European countries the EU and always come up in all those lists of what the best countries for privacy and VPNs are, as well as all those "most democratic and free countries" lists - so let's put them to the test. Contributors have also added Vietnam, Slovakia, Spain and Argentina to the table.<br /><br />
+
+Of course, there's many more countries in the world and many of them are lauded for their freedoms and protections from government overreach, for example I've heard good things about the Netherlands, Norway, Estonia, and Panama. But it's impossible to diligently compare all countries and there is no clear indication that I'm really missing out a hidden champion - a brief research shows that they all have some restrictions in this or that category. A final thought: for now, you might be able to find lots of freedom in a poor country with low Internet penetration where the government has better things to do than policing the web or isn't able to comprehensively enforce its laws. Why not host your VPS in Papua New Guinea, Transnistria, or Somaliland?</p>
+
+
+<details><summary><strong>Disclaimer regarding free speech</strong></summary>
+<p>To avoid misunderstandings, I would like to clarify that while I personally do not endorse any form of e.g. hate speech or discrimination, I believe in the principle that most speech and opinions should be legal, including speech that may be considered offensive or bigoted. Such speech should be countered with more speech and with dialogue, rather than through government censorship or legal penalties. I believe that government punishment of certain speech is ultimately damaging to democratic discourse, as hate speech laws tend to be very vague and can therefore potentially be misused by authoritarian governments to suppress dissent and limit free expression.
+<br /><br />
+To give some more examples:</p>
+<ul>
+	<li>I strongly disagree with discriminating or otherwise judging people based on their innate or immutable characteristics, such as ethnicity, sex, disability etc. However, I don't believe it should be the government's business to prosecute people for such speech, especially if the laws are worded very vaguely or if courts apply them unevenly and unpredictably. If even jokes or 'likes' on social media can potentially result in punishment, it means the only way to be safe from prosecution is to be quiet, and I believe that this will lead to self-censorship and fear of accidentally saying something that could be illegal, which ultimately harms democracy.</li>
+	<li>I don't think it's good to insult people's religious feelings, but I am opposed to the idea that religions should have privileged protections and that criticising religions should be something that can be <a href="https://en.wikipedia.org/wiki/E.S._v._Austria_(2018)" target="_blank">potentially illegal</a>.</li>
+	<li>I don't deny that the Holocaust happened, but I find it odd how some countries have specifically banned its denial, while at the same time it's often legal to deny other genocides. I think it can actually have the opposite effect, with people starting to wonder "why can't I say this? they must be hiding something!" In general, I disagree with laws that ban fringe theories on history - imagine if it was illegal to deny the moon landing or the Berlin wall or that something notable happened in 1989 on a big square in China's Northern Capital? These things are easy to prove and there is no need to jail people for saying things that can be easily countered with arguments.</li>
+	<li>I don't think insulting people is good, but I don't think it should be illegal, and I especially don't think that politicians or the head of state should be privileged in that regard; especially if it's not clearly defined what actually constitutes an insult<!-- and when even <a href="https://weltwoche.ch/daily/deutsche-staatsanwaltschaft-jagt-blogger-der-vorwurf-er-habe-ricarda-lang-chefin-der-deutschen-gruenen-als-dick-bezeichnet-nun-wurde-ihm-auch-das-bankkonto-gesperrt/" target="_blank">calling a politician "fat"</a> can potentially get you in trouble-->. Likewise, I think misgendering people on purpose is mean and offensive, but I don't believe that it is something the government should get involved in (e.g. German Selbstbestimmungsgesetz providing for a penalty of up to €10,000).</li>
+</ul>
+<p>In summary, I believe that speech is either entirely free or not at all; once exceptions are introduced, even with good intentions, free speech ceases to exist. I also believe that free speech is a good thing and that a democratic and open society cannot exist without it, even if is sometimes leads to discomfort or offense.</p>
+</details>
+
+
+<h2 class="center">Digital Freedom across the World - Country Comparison</h2>
+<p class="center">Source: eylenburg.github.io</p>
+<p class="center" style="color: red; font-size: small;" id="last-updated">Last updated: 21 December 2026</p>
+<p style="font-size: 75%; font-style: italic;"> This table is best viewed on a monitor with 1920px width (Full HD) with 100% display scaling.</p>
+
+
+<div>
+    <label style="font-size: 130%;"><input type="checkbox" id="expandCheckbox">Expand detail for all</label>
+</div>
+
+<p>Click on the "&#9654;" symbol to read more</p>
+
+<table class="comparison">
+<colgroup>
+<col style="text-align: left; white-space: nowrap; padding-right: 5px; width: var(--legendwidth);"> <!-- legend -->
+<col style="border-left: double; width: var(--columnwidth);">
+<col style="border-left: 1px solid lightgrey; width: var(--columnwidth);">
+<col style="border-left: 1px solid lightgrey; width: var(--columnwidth);">
+<col style="border-left: 1px solid lightgrey; width: var(--columnwidth);">
+<col style="border-left: 1px solid lightgrey; width: var(--columnwidth);">
+<col style="border-left: 1px solid lightgrey; width: var(--columnwidth);">
+<col style="border-left: 1px solid lightgrey; width: var(--columnwidth);">
+<col style="border-left: 1px solid lightgrey; width: var(--columnwidth);">
+<col style="border-left: 1px solid lightgrey; width: var(--columnwidth);">
+<col style="border-left: 1px solid lightgrey; width: var(--columnwidth);">
+<col style="border-left: 1px solid lightgrey; width: var(--columnwidth);">
+<col style="border-left: 1px solid lightgrey; width: var(--columnwidth);">
+</colgroup>
+
+<thead>
+<tr style="height: 1px; display: none;">
+<td style="width: var(--legendwidth);"></td>
+<td style="width: var(--columnwidth);"></td>
+<td style="width: var(--columnwidth);"></td>
+<td style="width: var(--columnwidth);"></td>
+<td style="width: var(--columnwidth);"></td>
+<td style="width: var(--columnwidth);"></td>
+<td style="width: var(--columnwidth);"></td>
+<td style="width: var(--columnwidth);"></td>
+<td style="width: var(--columnwidth);"></td>
+<td style="width: var(--columnwidth);"></td>
+<td style="width: var(--columnwidth);"></td>
+<td style="width: var(--columnwidth);"></td>
+<td style="width: var(--columnwidth);"></td>
+</tr>
+
+<tr>
+<th id="tableheader"></th>
+<th><strong>Legal restrictions of free speech online</strong><br />
+  <details><summary><span style="font-weight: normal;" class="smaller">Explanation</span></summary><br /><span style="font-weight: normal;">Not counting as "speech" in this context are: pornography, copyright infringement, defamation, fraud, and inciting imminent targeted violence.<br /><br />Vague laws without clear definitions of which expressions and opinions are illegal automatically result in "red".</span></details>
+</th>
+<th><strong>Censorship via access blocking</strong><br />
+  <details><summary><span style="font-weight: normal;" class="smaller">Explanation</span></summary><br /><span style="font-weight: normal;">Censorship by preventing users from reaching the whole site or app (ISP/DNS-level blocks, app-store bans, etc.). The content still exists somewhere and remains accessible from other countries; users in the country just can't get to it.</span></details>
+</th>
+<th><strong>Censorship via content removal/suppression</strong><br />
+  <details><summary><span style="font-weight: normal;" class="smaller">Explanation</span></summary><br /><span style="font-weight: normal;">Forcing deletion or suppression of specific pieces of content on an otherwise accessible platform (forced takedown of posts on social media, notice-and-takedown laws like DMCA, laws that purposefully trigger over-moderation/collateral censorship without the government having to directly order censorship, or algorithmic demotion/prioritization mandates). The site stays up, but the targeted material is erased, hidden, or deprioritized.</span></details>
+</th>
+<th><strong>Encryption bans<a href="#statetrojan">*</a></strong><br /><span class="smaller">(incl. government backdoors or client-side scanning)</span></th>
+<th><strong>Ban of anonymous VPNs, Tor, or I2P</strong></th>
+<th><strong>Age/ID verification for websites & social media</strong></th>
+<th><strong>Age/ID verification for devices & app stores</th>
+<th><strong>Key disclosure laws<a href="#statetrojan">*</a></strong><br /><span class="smaller">(obligation to decrypt data or disclose passwords)</span></th>
+<th><strong>Ban of anonymous digital payments</strong><br /><span class="smaller">(e.g. Monero)</span></th>
+<th><strong>Mandatory non-targeted metadata retention</strong><br /><span class="smaller">(for ISPs & Telecoms)</span></th>
+<th><strong>Mandatory registration for SIM cards</strong></th>
+<th><strong>No platform-agnostic Digital ID or e-Gov authentication</strong><br />  <details><summary><span style="font-weight: normal;" class="smaller">Explanation</span></summary><br /><span style="font-weight: normal;">Ideally, these digital services - including all digitally available high-trust actions - should be compatible with all computing platforms and not require anyone to use a specific operating system or device. Specifically, it should (a) not be smartphone-dependent, (b) not require a proprietary operating system, and (c) not require a Google, Apple, or Microsoft account.</span></details>
+</th>
+</tr>
+
+</thead>
+
+<tbody>
+
+<tr>
+<td><span class="country">U.S.</span> <span class="flag">&#127482;&#127480;</span><br /><span class="update">Last updated: 2026.12.10</span></td>
+<td class="lgreen"><details><summary><strong>Very few, but proposed</strong></summary>The First Amendment provides broad protection. The main unprotected categories are: <strong>obscenity</strong> (failing the Miller test), <strong>fraud</strong>, <strong>child pornography</strong>, <strong>incitement to imminent lawless action</strong> (Brandenburg test), <strong>true threats</strong>, <strong>fighting words</strong>, and <strong>perjury</strong>. Hate speech is generally protected unless it constitutes true threats or incitement. Defamation requires proof of falsity and, for public figures, actual malice.<br /> <span class="blue">The <span class="law">STOP HATE Act</span> (proposed 2025) would ban 'hate speech', antisemitism, and 'disinformation'.</span></details></td>
+<td class="lred"><details><summary><strong>Yes, cases of domain seizures & proposed</strong> </summary><span class="blue">The <span class="law">Block BEARD Act</span> (proposed 2025) would force ISPs and <span class="tooltip">other service providers<span class="tooltiptext">could include DNS resolvers, social media sites, search engines etc.</span></span> to block piracy websites. Similarly, the <span class="law"></span>Foreign Anti-Digital Piracy Act (FADPA)</span> (proposed 2025) and the <span class="law">DEFEND IP Act</span> (proposed 2026) would require ISPs and DNS resolvers to block piracy websites.</span></details></td>
+<td class="yellow"><details><summary><strong>Limited, but proposed</strong></summary>Critics worry that the <span class="law">Online Streaming Act</span> enables state control over what Canadians see online: it extends the CRTC's regulatory authority to online platforms (YouTube, Netflix, Spotify etc.), requiring them to promote Canadian content, with critics warning of algorithm manipulation and government overreach. <span class="blue">The proposed <span class="law">Safe Social Media Act (Bill C-34)</span> would create a Digital Safety Commission that can order content deleted, force AI chatbot operators to monitor chats and keep records (ending zero-retention policies), and impose age bans/verification.</span></details></td>
+<td class="red"><details><summary><strong>Yes (backdoor on demand)</strong></summary>The <span class="law">Lawful Access Act 2026 (Bill C-22)</span> (passed Parliament 12/2026) lets the government require 'core' electronic service providers to build and maintain <strong>technical capabilities for police and CSIS to access communications and data</strong>, and lets the Public Safety Minister impose the same by secret order on any provider. Providers <strong>cannot be required to decrypt information that users encrypted themselves</strong>, unless the provider supplied the encryption and holds the keys. Critics argue targeted access capabilities still amount to a <strong>backdoor on demand</strong>. Providers are <strong>gagged from revealing that they are subject to an order</strong>. <span class="blue"><span class="law">Bill C-26</span>, focused on cybersecurity and expanded surveillance powers, passed Parliament and reached Senate review in June 2024. The Senate found technical flaws and amended it, sending it back to the House of Commons. As of July 2025, it has not yet become law.</span></details></td>
+<td class="yellow"><details><summary><strong>Not banned, but restrictions</strong></summary>While VPNs are not banned, the <span class="law">Lawful Access Act 2026 (Bill C-22)</span> treats VPN providers as electronic service providers, so they can be required (by regulation or secret ministerial order) to <strong>retain connection metadata for up to 6 months</strong>. That would end no-logs VPN operation for providers based in Canada or serving Canadian users.</details></td>
+<td class="lgreen"><details><summary><strong>No, but proposed</strong></summary><span class="blue"><span class="law">Bill S-209</span>, aimed at mandatory age verification for access to online adult content, returned to the Senate for first reading in May 2025. Debate continues with a focus on privacy and implementation challenges. The bill has not yet been enacted. The proposed <span class="law">Safe Social Media Act (Bill C-34)</span> would ban under-16s from social media platforms and require age verification for everyone else.</span></details></td>
+<td class="green"><strong>No</strong></td>
+<td class="green"><strong>None</strong></td>
+<td class="yellow"><details><summary><strong>No bans, but restrictions</strong></summary>Monero has been delisted from most Canadian-accessible CEX due to KYC regulations, though it is not banned per se. Additionally, Trudeau's <span class="law">Emergencies Act</span> was invoked to temporarily restrict cryptocurrency transactions (including Monero) to disrupt funding for the Freedom Convoy protests, but this did not constitute an outright ban.</details></td>
+<td class="red"><details><summary><strong>Yes (up to 6 months)</strong></summary>The <span class="law">Lawful Access Act 2026 (Bill C-22)</span> authorises regulations requiring core providers (ISPs, telecoms, and other designated electronic service providers) to <strong>retain categories of metadata, including transmission data, for up to 6 months</strong>.</details></td>
+<td class="green"><strong>No</strong></td>
+<td class="green"><details><summary><strong>Platform-agnostic</strong>, can use browser + OTP</summary> Government services such as GCKey or Sign-In Partner support <strong>browser-based login with password + OTP</strong> (via SMS, email, or authenticator app), and no Android/iOS smartphone is mandatory for access or authentication.</details></td>
+</tr>
+
+</tbody>
+</table>
+
+<p>You can <a href="supporting/Oppression_Index.ods">find the calculations here</a>.</p>
+
+<h2>Don't be afraid to be an old man yelling at clouds</h2>
+
+<p>There is not much we can do as individuals, ultimately. Maybe those of us who are lucky enough to live in a democracy need to vote harder next time or sign another petition :^) Even when the noose gets tightened more and more, we should always try to opt out of government and corporate overreach wherever we still can. And make no mistake: even though Big Tech companies sometimes make a stand against the most malicious laws, that doesn't automatically make them the "good guys" either.<br /><br />
+
+<em>
+I will block all ads<br />
+I will block all trackers<br />
+I will reject all cookies<br />
+I will not subscribe to your newsletter<br />
+I will not download your app <br />
+I will not sign up or sign in<br />
+I will not enable DRM<br />
+I will bypass your paywall<br />
+I will not share my location<br />
+I will not hand out my phone number<br />
+I will not verify my identity or confirm my age<br />
+I will not solve your captcha<br />
+I will not turn off my VPN<br />
+I will disable telemetry<br />
+I will refuse remote attestation <sup><a href="pics/remote_attestation.jpeg" target="blank">Why?</a></sup><br />
+I will only use free software<br />
+I will not make a Google, Apple or Microsoft account <br />
+I will encrypt everything<br />
+I will pay in cash or Monero wherever possible<br />
+Simple as.
+</em>
+</p>
+
+<script>
+    // JavaScript to handle checkbox change
+    document.addEventListener('DOMContentLoaded', function() {
+        const checkbox = document.getElementById('expandCheckbox');
+        checkbox.checked = false; // Ensure the checkbox is unchecked on page load
+
+        checkbox.addEventListener('change', function() {
+            const detailsElements = document.querySelectorAll('table details');
+            detailsElements.forEach(details => {
+                details.open = this.checked; // Set open state based on checkbox
+            });
+        });
+    });
+</script>
+<script>
+  window.addEventListener('load', function() {
+    const table = document.querySelector('table.comparison');
+    if (!table) return;
+
+    // Select all rows, excluding those inside the <thead>
+    const rows = table.querySelectorAll('tr:not(thead tr)');
+
+    if (rows.length === 0) return;
+
+    let maxHeight = 0;
+
+    // Pass 1: Reset heights to 'auto' and find the tallest row
+    rows.forEach(row => {
+      row.style.height = 'auto';
+      const rowHeight = row.offsetHeight;
+      if (rowHeight > maxHeight) {
+        maxHeight = rowHeight;
+      }
+    });
+
+    // Pass 2: Apply the maximum height to all rows
+    rows.forEach(row => {
+      row.style.height = maxHeight + 'px';
+    });
+  });
+</script>
+<script src="bottom.js "></script>
+<script src="supporting/banner.js "></script>
+</body>
+</html>
