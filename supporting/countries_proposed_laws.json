@@ -176,6 +176,13 @@
   },
   {
     "country": "Canada",
+    "status": "proposed",
+    "column": "metadata_retention",
+    "law_name": "Bill C-34 (Safe Social Media Act)",
+    "comment": "Would de facto ban Zero Data Retention policies for AI providers."
+  },
+  {
+    "country": "Canada",
     "status": "recommended",
     "column": "free_speech",
     "law_name": "",
