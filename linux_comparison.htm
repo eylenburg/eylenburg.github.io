@@ -30,7 +30,7 @@
 }
 
 table.comparison {
-width: calc(var(--legendwidth) + 17 * var(--distrowidth));
+width: calc(var(--legendwidth) + 18 * var(--distrowidth));
 }
 
 table.split {
@@ -148,7 +148,7 @@ Distributions mostly differ in their package manager and their default choices (
 <ul><li>Arch</li><li>Debian</li><li>Red Hat Enterprise Linux and the RHELatives (like CentOS, Rocky, Alma)</li><li>SUSE Linux Enterprise</li></ul>
 
 <em><strong>Experts</strong>. Same as above but there is additional distro-specific knowledge to learn.</em>
-<ul><li>Slackware - no dependency resolution for packages</li><li>Gentoo - source-based distribution</li><li>Alpine - doesn't use GNU userland</li><li>NixOS and Guix System - declaratively configured using their own programming languages</li></ul></p>
+<ul><li>Slackware - no dependency resolution for packages</li><li>Gentoo - source-based distribution</li><li>Alpine - doesn't use GNU userland</li><li>Chimer - doesn't use GNU userland (FreBSD-based userland instead)</li><li>NixOS and Guix System - declaratively configured using their own programming languages</li></ul></p>
 <p>For this comparison I have focused mostly on "original" distributions rather than forks as there's often only superficial differences between closely related distros. For example, the only differences between Ubuntu and Mint would be that Mint is only available for x86_64, that fewer desktop environments are available "preinstalled" for Mint, that Mint doesn't have the longer update support that Ubuntu Pro offers, and that Mint preinstalls Flatpak instead of Snap.</p>
 
 <h2 class="center">Comparison of Linux Distributions</h2>
@@ -174,6 +174,7 @@ Distributions mostly differ in their package manager and their default choices (
     <label><input type="checkbox" checked onchange="toggleColumn(15)"> NixOS</label>
     <label><input type="checkbox" checked onchange="toggleColumn(16)"> Guix System</label>
     <label><input type="checkbox" checked onchange="toggleColumn(17)"> Solus</label>
+    <label><input type="checkbox" checked onchange="toggleColumn(18)"> Chimera</label>
 </div>
 
 <table class="comparison" id="distrocomp">
@@ -197,6 +198,7 @@ Distributions mostly differ in their package manager and their default choices (
 <col style="border-left: 1px solid lightgrey; width: var(--distrowidth);">
 <col style="border-left: 1px solid lightgrey; width: var(--distrowidth);">
 <col style="border-left: 1px solid lightgrey; width: var(--distrowidth);">
+<col style="border-lift: 1px solid lightgrey; width: var(--distrowidth);">
 </colgroup>
 
 <thead>
@@ -219,6 +221,7 @@ Distributions mostly differ in their package manager and their default choices (
 <td>NixOS</td>
 <td>Guix System</td>
 <td>Solus</td>
+<td>Chimera</td>
 </tr>
 </thead>
 
@@ -243,11 +246,12 @@ Distributions mostly differ in their package manager and their default choices (
 <td><img class="logo" src="pics/logos/distros/nixos.png" /></td>
 <td><img class="logo" src="pics/logos/distros/guixsd.png" /></td>
 <td><img class="logo" src="pics/logos/distros/solus.png" /></td>
+<td><img class="logo" src="pics/logos/distros/chimera.png"/></td>
 </tr>
 
 <tr>
 <td class="legend semititle">Development &amp; Background</td>
-<td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td>
+<td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td>
 </tr>
 
 <tr>
@@ -261,6 +265,7 @@ Distributions mostly differ in their package manager and their default choices (
 <td>Independent</td>
 <td>Independent (forked from Mandriva)</td>
 <td>Independent (forked from Mandriva)</td>
+<td>Independent</td>
 <td>Independent</td>
 <td>Independent</td>
 <td>Independent</td>
@@ -290,6 +295,7 @@ Distributions mostly differ in their package manager and their default choices (
 <td>2003</td>
 <td>2013</td>
 <td>2015</td>
+<td>2021</td>
 </tr>
 
 <tr>
@@ -300,6 +306,7 @@ Distributions mostly differ in their package manager and their default choices (
 <td>Corporate (SUSE)</td>
 <td>Community, with corporate backing (IBM)</td>
 <td>Corporate (IBM)</td>
+<td>Community</td>
 <td>Community</td>
 <td>Community</td>
 <td>Community</td>
@@ -332,6 +339,7 @@ Distributions mostly differ in their package manager and their default choices (
 <td class="yes">Free</td>
 <td class="yes">Free</td>
 <td class="yes">Free</td>
+<td class="yes">Free</td>
 </tr>
 
 <tr>
@@ -353,13 +361,14 @@ Distributions mostly differ in their package manager and their default choices (
 <td class="yes">Free</td>
 <td class="yes">Free</td>
 <td class="yes">Free</td>
+<td class="yes">Free</td>
 </tr>
 
-<tr><td height="10" class="legend"></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td height="10" class="legend"></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><td></td></td></tr>
 
 <tr>
 <td class="legend semititle">Philosophy</td>
-<td></td><td></td><td class="splitcell"><table class="split"><tr><td style="word-break: break-all; font-size: smaller; font-weight: bold;">Tumble-<br />weed</td><td style="font-size: smaller; font-weight: bold;">Micro<wbr>OS</td></tr></table></td><td></td><td class="splitcell"><table class="split"><tr><td style="font-size: smaller; font-weight: bold;">Work-<br />station</td><td style="font-size: smaller; font-weight: bold;">Ato&shy;mic Desk&shy;top</td></tr></table></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td>
+<td></td><td></td><td class="splitcell"><table class="split"><tr><td style="word-break: break-all; font-size: smaller; font-weight: bold;">Tumble-<br />weed</td><td style="font-size: smaller; font-weight: bold;">Micro<wbr>OS</td></tr></table></td><td></td><td class="splitcell"><table class="split"><tr><td style="font-size: smaller; font-weight: bold;">Work-<br />station</td><td style="font-size: smaller; font-weight: bold;">Ato&shy;mic Desk&shy;top</td></tr></table></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td>
 </tr>
 
 <tr>
@@ -380,6 +389,7 @@ Distributions mostly differ in their package manager and their default choices (
 <td class="greyblue">Hybrid</td>
 <td class="greyblue">Hybrid</td>
 <td class="blue2">Source-based</td>
+<td class="grey">Binary</td>
 <td class="grey">Binary</td>
 </tr>
 
@@ -402,6 +412,7 @@ Distributions mostly differ in their package manager and their default choices (
 <td class="tooltip purple">Immutable <span class="tooltiptext">declarative</span></td>
 <td class="tooltip purple">Immutable <span class="tooltiptext">declarative</span></td>
 <td class="grey">Traditional</td>
+<td class="grey">Traditional</td>
 </tr>
 
 <tr>
@@ -422,6 +433,7 @@ Distributions mostly differ in their package manager and their default choices (
 <td class="no">No</td>
 <td class="yes">Yes</td>
 <td class="yes">Yes</td>
+<td class="no">No</td>
 <td class="no">No</td>
 </tr>
 
@@ -444,13 +456,14 @@ Distributions mostly differ in their package manager and their default choices (
 <td class="grey">No</td>
 <td class="extracolour1">Yes, and even uses the linux-libre kernel</td>
 <td class="grey">No</td>
+<td class="grey"> <span style="font-size: x-small;">(free software in the main repo, but fimrware and some blobs are shipped)</span></td>
 </tr>
 
-<tr><td height="10" class="legend"></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td height="10" class="legend"></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 
 <tr>
 <td class="legend semititle">Release schedule &amp; Reliability</td>
-<td></td><td></td><td></td><td></td><td class="splitcell"><table class="split"><tr><td style="font-size: smaller; font-weight: bold;">Work-<br />station</td><td style="font-size: smaller; font-weight: bold;">Ato&shy;mic Desk&shy;top</td></tr></table></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td>
+<td></td><td></td><td></td><td></td><td class="splitcell"><table class="split"><tr><td style="font-size: smaller; font-weight: bold;">Work-<br />station</td><td style="font-size: smaller; font-weight: bold;">Ato&shy;mic Desk&shy;top</td></tr></table></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td>
 </tr>
 
 <tr>
@@ -472,6 +485,7 @@ Distributions mostly differ in their package manager and their default choices (
 <td class="greyblue">Hybrid</td>
 <td class="blue2">Rolling</td>
 <td class="blue2">Rolling</td>
+<td class="blue2">Rolling</td>
 </tr>
 
 <tr>
@@ -487,6 +501,7 @@ Distributions mostly differ in their package manager and their default choices (
 <td class="no">No</td>
 <td class="no">No</td>
 <td class="yes">Yes (no fixed EOL date)</td>
+<td class="no">No</td>
 <td class="no">No</td>
 <td class="no">No</td>
 <td class="no">No</td>
@@ -514,17 +529,19 @@ Distributions mostly differ in their package manager and their default choices (
 <td class="yes" style="font-size: x-small;"><code>nixos-rebuild switch</code></td>
 <td class="yes" style="font-size: x-small;"><code>guix system roll-back</code></td>
 <td class="yes" style="font-size: x-small;"><code>eopkg history</code></td>
+<td class="no">No</td>
 </tr>
 
-<tr><td height="10" class="legend"></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td height="10" class="legend"></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 
 <tr>
 <td class="legend semititle">CPU compatibility</td>
-<td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td>
+<td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td>
 </tr>
 
 <tr>
 <td class="legend">amd64 (64-bit AMD/Intel)</td>
+<td class="yes">Yes</td>
 <td class="yes">Yes</td>
 <td class="yes">Yes</td>
 <td class="yes">Yes</td>
@@ -563,6 +580,7 @@ Distributions mostly differ in their package manager and their default choices (
 <td class="yes">Yes</td>
 <td class="yes">Yes</td>
 <td class="no">No</td>
+<td class="yes">Yes</td>
 </tr>
 
 <tr>
@@ -584,6 +602,7 @@ Distributions mostly differ in their package manager and their default choices (
 <td class="no">No</td>
 <td class="no">No</td>
 <td class="no">No</td>
+<td class="yes">Yes</td>
 </tr>
 
 <tr>
@@ -601,6 +620,7 @@ Distributions mostly differ in their package manager and their default choices (
 <td class="no">No</td>
 <td class="yes">Yes</td>
 <td class="yes">Yes</td>
+<td class="no">No</td>
 <td class="no">No</td>
 <td class="no">No</td>
 <td class="no">No</td>
@@ -626,6 +646,7 @@ Distributions mostly differ in their package manager and their default choices (
 <td class="no">No</td>
 <td class="no">No</td>
 <td class="no">No</td>
+<td class="yes">Yes</td>
 </tr>
 
 <tr>
@@ -647,14 +668,15 @@ Distributions mostly differ in their package manager and their default choices (
 <td class="almost">Minimal image</td>
 <td class="yes">Yes</td>
 <td class="no">No</td>
+<td class="no">No</td>
 </tr>
 
-<tr><td height="10" class="legend"></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td height="10" class="legend"></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 
 
 <tr>
 <td class="legend semititle">Ease of use (default setup)</td>
-<td></td><td></td><td class="splitcell"><table class="split"><tr><td style="word-break: break-all; font-size: smaller; font-weight: bold;">Tumble-<br />weed</td><td style="font-size: smaller; font-weight: bold;">Micro<wbr>OS</td></tr></table></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td>
+<td></td><td></td><td class="splitcell"><table class="split"><tr><td style="word-break: break-all; font-size: smaller; font-weight: bold;">Tumble-<br />weed</td><td style="font-size: smaller; font-weight: bold;">Micro<wbr>OS</td></tr></table></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td>
 </tr>
 
 <tr>
@@ -676,6 +698,7 @@ Distributions mostly differ in their package manager and their default choices (
 <td class="yes">Yes (Calamares)</td>
 <td class="mixed">Text-based (Guix installer)</td>
 <td class="yes">Yes (Calamares)</td>
+<td class="no">No, manual Install</td>
 </tr>
 
 <tr>
@@ -697,6 +720,7 @@ Distributions mostly differ in their package manager and their default choices (
 <td class="yes">Yes</td>
 <td class="yes">Yes</td>
 <td class="yes">Yes</td>
+<td class="almost">Only if installing from GNOME or Plasma live image</td>
 </tr>
 
 <tr>
@@ -718,6 +742,7 @@ Distributions mostly differ in their package manager and their default choices (
 <td class="no">No</td>
 <td class="no">No</td>
 <td class="mixed">Limited (e.g. driver manager)</td>
+<td class="no">No</td>
 </tr>
 
 <tr>
@@ -739,6 +764,7 @@ Distributions mostly differ in their package manager and their default choices (
 <td class="no">No</td>
 <td class="no">No</td>
 <td class="yes">Yes</td>
+<td class="no">No</td>
 </tr>
 
 <tr>
@@ -760,13 +786,14 @@ Distributions mostly differ in their package manager and their default choices (
 <td class="no">No</td>
 <td class="no">No</td>
 <td class="yes">Installed by default</td>
+<td class="no">No</td>
 </tr>
 
-<tr><td height="10" class="legend"></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td height="10" class="legend"></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 
 <tr>
 <td class="legend semititle">Defaults</td>
-<td></td><td></td><td class="splitcell"><table class="split"><tr><td style="word-break: break-all; font-size: smaller; font-weight: bold;">Tumble-<br />weed</td><td style="font-size: smaller; font-weight: bold;">Micro<wbr>OS</td></tr></table></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td>
+<td></td><td></td><td class="splitcell"><table class="split"><tr><td style="word-break: break-all; font-size: smaller; font-weight: bold;">Tumble-<br />weed</td><td style="font-size: smaller; font-weight: bold;">Micro<wbr>OS</td></tr></table></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td>
 </tr>
 
 <!-- colour logic: grey = the classic, original tech. blue and purple = newer or alternative technologies; use blue for the one that came first, then purple -->
@@ -790,6 +817,7 @@ Distributions mostly differ in their package manager and their default choices (
 <td class="grey">Firefox</td>
 <td>-</td>
 <td class="grey">Firefox</td>
+<td class="grey">Firefox</td>
 </tr>
 
 <tr>
@@ -811,6 +839,7 @@ Distributions mostly differ in their package manager and their default choices (
 <td class="grey">ext4</td>
 <td class="grey">ext4</td>
 <td class="grey">ext4</td>
+<td><em>no default</em></td>
 </tr>
 
 <tr>
@@ -832,6 +861,7 @@ Distributions mostly differ in their package manager and their default choices (
 <td>No swap</td>
 <td>No swap</td>
 <td class="purple">ZRAM</td>
+<td><em>no default</em></td>
 </tr>
 
 <tr>
@@ -853,6 +883,7 @@ Distributions mostly differ in their package manager and their default choices (
 <td class="blue2">systemd</td>
 <td class="extracolour2">Shepherd</td>
 <td class="blue2">systemd</td>
+<td class="purple tooltip">dinit <span class="tooltiptext">service manager and init system, developed for Chimera</span></td>
 </tr>
 
 <tr>
@@ -864,6 +895,7 @@ Distributions mostly differ in their package manager and their default choices (
 <td class="grey">X.org</td>
 <td class="tooltip">None<span class="tooltiptext">X.org has been dropped from the RHEL 10 repository. X11-exclusive apps run via XWayland. GNOME on Wayland is the only officially supported desktop. KDE Plasma (on Wayland) is available if installed from the unofficial EPEL repo.</span></td>
 <td class="blue2">XLibre</td>
+<td class="grey">X.org</td>
 <td class="grey">X.org</td>
 <td class="grey">X.org</td>
 <td class="grey">X.org</td>
@@ -895,6 +927,7 @@ Distributions mostly differ in their package manager and their default choices (
 <td class="grey">GNU</td>
 <td class="grey">GNU</td>
 <td class="grey">GNU</td>
+<td class="purple tooltip">FreeBSD-based <span class="tooltiptext">BSD-derived userland instead of GNU coreutils</span></td>
 </tr>
 
 <tr>
@@ -916,6 +949,7 @@ Distributions mostly differ in their package manager and their default choices (
 <td class="grey">glibc</td>
 <td class="grey">glibc</td>
 <td class="grey">glibc</td>
+<td class="blue2">musl</td>
 </tr>
 
 <tr>
@@ -937,6 +971,7 @@ Distributions mostly differ in their package manager and their default choices (
 <td class="grey">bash</td>
 <td class="grey">bash</td>
 <td class="grey">bash</td>
+<td class="purple tooltip">sh (FreeBSD ash)<span class="tooltiptext">bash is available in the repo</span></td>
 </tr>
 
 
@@ -959,6 +994,7 @@ Distributions mostly differ in their package manager and their default choices (
 <td class="greyblue">sudo and su</td>
 <td class="greyblue">sudo and su</td>
 <td class="blue2 tooltip">sudo<span class="tooltiptext">By default, the root account is locked and <code>su</code> can't be used</span></td>
+<td class="blue2 tooltip">doas<span class="tooltiptext">recommended; <code>sudo</code></span> is available in the repo</td>
 </tr>
 
 <tr>
@@ -980,6 +1016,7 @@ Distributions mostly differ in their package manager and their default choices (
 <td style="padding: 0; margin: 0;"><span class="purple" style="display: block; width: 100%;">systemd-boot /</span><span class="blue2" style="display: block; width: 100%;">grub (BIOS)</span></td>
 <td class="blue2">grub</td>
 <td class="blue2">grub</td>
+<td class="blue2 tooltip">grub <span class="blue2 tooltiptext">systemd-boot is also available and <a href="https://chimera-linux.org/docs/installation/partitioning/encrypted">different recommendations are given</a> depending on use case.</span></td>
 </tr>
 
 <tr>
@@ -1001,6 +1038,7 @@ Distributions mostly differ in their package manager and their default choices (
 <td class="grey">gcc</td>
 <td class="grey">gcc</td>
 <td class="grey">gcc</td>
+<td class="blue2">clang</td>
 </tr>
 
 <tr>
@@ -1023,13 +1061,14 @@ Distributions mostly differ in their package manager and their default choices (
 <td class="grey">vanilla</td>
 <td class="purple">linux-libre</td>
 <td class="blue2">customized</td>
+<td class="grey">vanilla</td>
 </tr>
 
-<tr><td height="10" class="legend"></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td height="10" class="legend"></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 
 <tr>
 <td class="legend semititle">Suppor&shy;ted desktops:</td>
-<td></td><td></td><td class="splitcell"><table class="split"><tr><td style="word-break: break-all; font-size: smaller; font-weight: bold;">Tumble-<br />weed</td><td style="font-size: smaller; font-weight: bold;">Micro<wbr>OS</td></tr></table></td><td></td><td class="splitcell"><table class="split"><tr><td style="font-size: smaller; font-weight: bold;">Work-<br />station</td><td style="font-size: smaller; font-weight: bold;">Ato&shy;mic Desk&shy;top</td></tr></table></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td>
+<td></td><td></td><td class="splitcell"><table class="split"><tr><td style="word-break: break-all; font-size: smaller; font-weight: bold;">Tumble-<br />weed</td><td style="font-size: smaller; font-weight: bold;">Micro<wbr>OS</td></tr></table></td><td></td><td class="splitcell"><table class="split"><tr><td style="font-size: smaller; font-weight: bold;">Work-<br />station</td><td style="font-size: smaller; font-weight: bold;">Ato&shy;mic Desk&shy;top</td></tr></table></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><td></td></td>
 </tr>
 
 <tr>
@@ -1051,6 +1090,7 @@ Distributions mostly differ in their package manager and their default choices (
 <td class="almost">Option during instal&shy;lation</td>
 <td class="almost">Option during instal&shy;lation</td>
 <td class="almost">Plasma<br />Edition</td>
+<td class="mixed tooltip">In repo<span class="tooltiptext">official live image available</span></td>
 </tr>
 
 
@@ -1073,6 +1113,7 @@ Distributions mostly differ in their package manager and their default choices (
 <td class="yes">Pre-selected choice</td>
 <td class="almost">Option during instal&shy;lation</td>
 <td class="almost">GNOME Edition</td>
+<td class="almost">GNOME live image</td>
 </tr>
 
 <tr>
@@ -1094,6 +1135,7 @@ Distributions mostly differ in their package manager and their default choices (
 <td class="almost">Option during instal&shy;lation</td>
 <td class="almost">Option during instal&shy;lation</td>
 <td class="almost">Xfce Edition</td>
+<td class="mixed">In repo</td>
 </tr>
 
 <tr>
@@ -1115,6 +1157,7 @@ Distributions mostly differ in their package manager and their default choices (
 <td class="almost">Option during instal&shy;lation</td>
 <td class="almost">Option during instal&shy;lation</td>
 <td class="mixed">In repo</td>
+<td class="no">No</td>
 </tr>
 
 <tr>
@@ -1136,6 +1179,7 @@ Distributions mostly differ in their package manager and their default choices (
 <td class="almost">Option during instal&shy;lation</td>
 <td class="mixed">In repo</td>
 <td class="no">No</td>
+<td class="mixed tooltip">In repo <span class="mixed tooltiptext">some components missing</span></td>
 </tr>
 
 <tr>
@@ -1155,6 +1199,7 @@ Distributions mostly differ in their package manager and their default choices (
 <td class="no">No</td>
 <td class="mixed">In repo</td>
 <td class="almost">Option during instal&shy;lation</td>
+<td class="no">No</td>
 <td class="no">No</td>
 <td class="no">No</td>
 </tr>
@@ -1178,6 +1223,7 @@ Distributions mostly differ in their package manager and their default choices (
 <td class="mixed">In repo</td>
 <td class="no">No</td>
 <td class="no">No</td>
+<td class="no">No</td>
 </tr>
 
 <tr>
@@ -1199,6 +1245,7 @@ Distributions mostly differ in their package manager and their default choices (
 <td class="mixed">In repo</td>
 <td class="no">No</td>
 <td class="almost">Budgie Edition</td>
+<td class="no">No</td>
 </tr>
 
 <tr>
@@ -1215,6 +1262,7 @@ Distributions mostly differ in their package manager and their default choices (
 <td class="notreally">3rd-party repo</td>
 <td class="no">No</td>
 <td class="notreally">3rd-party overlay</td>
+<td class="no">No</td>
 <td class="no">No</td>
 <td class="no">No</td>
 <td class="no">No</td>
@@ -1241,15 +1289,16 @@ Distributions mostly differ in their package manager and their default choices (
 <td class="mixed">In repo</td>
 <td class="no">No</td>
 <td class="no">No</td>
+<td class="no">No</td>
 </tr>
 
 
 
-<tr><td height="10" class="legend"></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td height="10" class="legend"></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 
 <tr>
 <td class="legend semititle">Package management</td>
-<td></td><td></td><td class="splitcell"><table class="split"><tr><td style="word-break: break-all; font-size: smaller; font-weight: bold;">Tumble-<br />weed</td><td style="font-size: smaller; font-weight: bold;">Micro<wbr>OS</td></tr></table></td><td></td><td class="splitcell"><table class="split"><tr><td style="font-size: smaller; font-weight: bold;">Work-<br />station</td><td style="font-size: smaller; font-weight: bold;">Ato&shy;mic Desk&shy;top</td></tr></table></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td>
+<td></td><td></td><td class="splitcell"><table class="split"><tr><td style="word-break: break-all; font-size: smaller; font-weight: bold;">Tumble-<br />weed</td><td style="font-size: smaller; font-weight: bold;">Micro<wbr>OS</td></tr></table></td><td></td><td class="splitcell"><table class="split"><tr><td style="font-size: smaller; font-weight: bold;">Work-<br />station</td><td style="font-size: smaller; font-weight: bold;">Ato&shy;mic Desk&shy;top</td></tr></table></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td>
 </tr>
 
 <tr>
@@ -1271,6 +1320,7 @@ Distributions mostly differ in their package manager and their default choices (
 <td>NAR.XZ (Nix)</td>
 <td>NAR.XZ (Guix)</td>
 <td>EOPKG</td>
+<td>APK</td>
 </tr>
 
 <tr>
@@ -1292,9 +1342,10 @@ Distributions mostly differ in their package manager and their default choices (
 <td>Nix</td>
 <td>Guix</td>
 <td>eopkg</td>
+<td>apk</td>
 </tr>
 
-<tr><td class="legend" style="text-align: left; text-decoration: underline;">Suppor&shy;ted "universal" package formats:</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class="legend" style="text-align: left; text-decoration: underline;">Suppor&shy;ted "universal" package formats:</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 
 <tr>
 <td class="legend">Flatpak</td>
@@ -1315,6 +1366,7 @@ Distributions mostly differ in their package manager and their default choices (
 <td class="mixed">In repo</td>
 <td class="mixed">In repo</td>
 <td class="yes">Preinstalled</td>
+<td class="mixed">In repo</td>
 </tr>
 
 <tr>
@@ -1336,6 +1388,7 @@ Distributions mostly differ in their package manager and their default choices (
 <td class="no">No</td>
 <td class="no">No</td>
 <td class="yes">Preinstalled</td>
+<td class="no">No</td>
 </tr>
 
 <tr>
@@ -1357,6 +1410,7 @@ Distributions mostly differ in their package manager and their default choices (
 <td class="almost">Should work <span style="font-size: x-small;">(<code>appimage-run</code>)</span></td>
 <td class="mixed"><span class="tooltip">Can work<span class="tooltiptext">Many AppImages require installation of <code>libfuse2</code> to run</span></span> <span style="font-size: x-small;">(<span class="tooltip"><code>--emulate-fhs</code><span class="tooltiptext">guix shell --container --emulate-fhs</span></span>)</span></td>
 <td class="almost tooltip">Should work<span class="tooltiptext"><code>libfuse2</code> is installed by default</span></td>
+<td class="no tooltip">Most likely not working<span class="tooltiptext">due to missing glibc</span></td>
 </tr>
 
 <tr>
@@ -1366,6 +1420,7 @@ Distributions mostly differ in their package manager and their default choices (
 <td class="splitcell"><table class="split"><tr><td class="line"></td><td class="yes">Yes</td></tr></table></td>
 <td class="line"></td>
 <td class="splitcell"><table class="split"><tr><td class="line"></td><td class="yes">Yes <span class="tooltip">(tool&shy;bx)<span class="tooltiptext">similar to distrobox but lacking some features</span></span></td></tr></table></td>
+<td class="line"></td>
 <td class="line"></td>
 <td class="line"></td>
 <td class="line"></td>
@@ -1446,14 +1501,14 @@ Distributions mostly differ in their package manager and their default choices (
 
 <tr>
 <td class="legend"></td>
-<td colspan="17" style="font-style: italic; text-align: center;">Other cross-platform package managers such as `<strong>nix</strong>`, `<strong>guix</strong>`, `<strong>cpak</strong>`, `<strong>brew</strong>`, `<strong>pkgsrc</strong>` or `<strong>0install</strong>` are widely compatible across Linux distributions.</td>
+<td colspan="18" style="font-style: italic; text-align: center;">Other cross-platform package managers such as `<strong>nix</strong>`, `<strong>guix</strong>`, `<strong>cpak</strong>`, `<strong>brew</strong>`, `<strong>pkgsrc</strong>` or `<strong>0install</strong>` are widely compatible across Linux distributions.</td>
 </tr>
 
-<tr><td height="10" class="legend"></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td height="10" class="legend"></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 
 <tr>
 <td class="legend semititle">Security</td>
-<td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td>
+<td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td>
 </tr>
 
 <tr>
@@ -1475,6 +1530,7 @@ Distributions mostly differ in their package manager and their default choices (
 <td class="yes">Yes</td>
 <td class="yes">Yes</td>
 <td class="yes">Yes</td>
+<td class="notreally">No, manual setup using cryptsetup</td>
 </tr>
 
 <tr>
@@ -1496,6 +1552,7 @@ Distributions mostly differ in their package manager and their default choices (
 <td class="no">No</td>
 <td class="no">No</td>
 <td class="yes">Yes</td>
+<td class="no">No</td>
 </tr>
 
 <tr>
@@ -1517,6 +1574,7 @@ Distributions mostly differ in their package manager and their default choices (
 <td class="no">No</td>
 <td class="no">No</td>
 <td class="yes">AppArmor</td>
+<td class="no">No</td>
 </tr>
 
 </tbody>
